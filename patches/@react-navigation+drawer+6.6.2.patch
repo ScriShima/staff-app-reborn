@@ -1,0 +1,60 @@
+diff --git a/node_modules/@react-navigation/drawer/src/types.tsx b/node_modules/@react-navigation/drawer/src/types.tsx
+index 16cb4fc..efafc3b 100644
+--- a/node_modules/@react-navigation/drawer/src/types.tsx
++++ b/node_modules/@react-navigation/drawer/src/types.tsx
+@@ -48,6 +48,7 @@ export type DrawerNavigationConfig = {
+ };
+ 
+ export type DrawerNavigationOptions = HeaderOptions & {
++  onPressDisabled?:boolean
+   /**
+    * Title text for the screen.
+    */
+diff --git a/node_modules/@react-navigation/drawer/src/views/DrawerItem.tsx b/node_modules/@react-navigation/drawer/src/views/DrawerItem.tsx
+index a1f36f1..49645ac 100644
+--- a/node_modules/@react-navigation/drawer/src/views/DrawerItem.tsx
++++ b/node_modules/@react-navigation/drawer/src/views/DrawerItem.tsx
+@@ -13,6 +13,7 @@ import {
+ } from 'react-native';
+ 
+ type Props = {
++  disabled?:boolean
+   /**
+    * The label text of the item.
+    */
+@@ -114,6 +115,7 @@ const LinkPressable = ({
+     // We need to use `onClick` to be able to prevent default browser handling of links.
+     return (
+       <Link
++        disabled={rest.disabled}
+         {...rest}
+         to={to}
+         style={[styles.button, style]}
+@@ -171,6 +173,7 @@ export default function DrawerItem(props: Props) {
+     pressOpacity,
+     testID,
+     accessibilityLabel,
++    disabled,
+     ...rest
+   } = props;
+ 
+@@ -189,6 +192,7 @@ export default function DrawerItem(props: Props) {
+       style={[styles.container, { borderRadius, backgroundColor }, style]}
+     >
+       <LinkPressable
++      disabled={disabled}
+         testID={testID}
+         onPress={onPress}
+         style={[styles.wrapper, { borderRadius }]}
+diff --git a/node_modules/@react-navigation/drawer/src/views/DrawerItemList.tsx b/node_modules/@react-navigation/drawer/src/views/DrawerItemList.tsx
+index 76f0125..7230563 100644
+--- a/node_modules/@react-navigation/drawer/src/views/DrawerItemList.tsx
++++ b/node_modules/@react-navigation/drawer/src/views/DrawerItemList.tsx
+@@ -86,6 +86,7 @@ export default function DrawerItemList({
+         labelStyle={drawerLabelStyle}
+         style={drawerItemStyle}
+         to={buildLink(route.name, route.params)}
++        disabled={descriptors[route.key].options.onPressDisabled}
+         onPress={onPress}
+       />
+     );

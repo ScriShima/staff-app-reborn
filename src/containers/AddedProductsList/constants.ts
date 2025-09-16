@@ -1,0 +1,5 @@
+export const ADD_PRODUCT = 'app/AddedProductsList/ADD_PRODUCT'
+export const DELETE_PRODUCT = 'app/AddedProductsList/DELETE_PRODUCT'
+export const INCREASE_QUANTITY = 'app/AddedProductsList/INCREASE_QUANTITY'
+export const DECREASE_QUANTITY = 'app/AddedProductsList/DECREASE_QUANTITY'
+export const CLEAN_UP = 'app/AddedProductsList/CLEAN_UP'

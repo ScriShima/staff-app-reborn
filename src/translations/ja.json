@@ -1,0 +1,1356 @@
+{
+  "app.components.Collapsible.allTreatments "を参照してください。 "すべての治療法"
+  "app.components.CompletedPaymentModal.completed": "Completed"
+  "app.components.CompletedPaymentModal.completedDescriptionPrt1": "に全額入金されました。
+  "app.components.CompletedPaymentModal.completedDescriptionPrt2": "によるXCompXである。
+  "app.components.ConfirmationModal.cancel "です。 "Cancel "です。
+  "app.components.ConfirmationModal.delete "です。 "Delete "を使用しています。
+  "app.components.stripeWebViewModal.close": "Close "です。
+  "app.containers.addedProductsList.addProduct": "Add Product"（製品の追加）。
+  "app.containers.addedProductsList.total": "Total:",
+  "app.container.payAppointmentAdapter.loading": "loading... "という言葉があります。
+  "app.container.payAppointmentAdapter.payNow": "Pay now"
+  "app.navigators.staff.bottomTabNavigator.activity": "Activity "です。
+  "app.navigators.staff.bottomTabNavigator.bookings "を参照してください。 "Booking",
+  "app.navigators.staff.bottomTabNavigator.contacts": "Contacts"(コンタクト)です。
+  "app.navigators.staff.bottomTabNavigator.menu "です。 "メニュー "です。
+  "app.navigators.staff.bottomTabNavigator.today": "Today "です。
+  "app.screen.StripePaymentModal.close": "Close "です。
+  "app.screen.activity.addPayment": "Added direct debit payment "となっています。
+  "app.screen.activity.all "です。 "All "です。
+  "app.screen.activity.apply": "Apply "をクリックしてください。
+  "app.screen.activity.bodyComp": "体組成記録の追加"。
+  "app.screen.activity.bodyTreatment "です。 "Added Body Treatment Record "のことです。
+  "app.screen.activity.booked "です。 "Booked Appointment"（予約済みのアポイントメント）です。
+  "app.screen.activity.cancel "です。 "キャンセルされたアポイントメント"。
+  "app.screen.activity.cancelledMandate": "Cancelled direct debit mandate"（キャンセルされたダイレクトデビットマンデート）。
+  "app.screen.activity.changed "です。 "Changed Appointment Status"（予約状況の変更）です。
+  "app.screen.activity.clinicNote "です。 "Added Clinic Note "です。
+  "app.screen.activity.consent": "Signed Consent Form"（署名された同意書）です。
+  "app.screen.activity.createdMandate": "Created direct debit mandate"（ダイレクトデビット・マンデートの作成）。
+  "app.screen.activity.deletedMandate": "Deleted direct debit mandate "の略。
+  "app.screen.activity.deposited "です。 "Deposited Into Balance"
+  "app.screen.activity.filter": "Filters "です。
+  "app.screen.activity.header"。 "Activity "です。
+  "app.screen.activity.issued "です。 "Issued Receipt"（発行されたレシート）です。
+  "app.screen.activity.items.appAt": "appointment at "です。
+  "app.screen.activity.items.booked": "ブッキング "ですね。
+  "app.screen.activity.items.bookingID": "BOOKING ID#"です。
+  "app.screen.activity.items.bookingRescheduled": "Booking Rescheduled"（予約の変更）です。
+  "app.screen.activity.items.bookingStatus": "Booking Status Changed"（予約状況の変更）。
+  "app.screen.activity.items.changedStatus": "changed status to "となっています。
+  "app.screen.activity.items.from": "から "です。 ",
+  "app.screen.activity.items.fromStaff "です。 "スタッフから ",
+  "app.screen.activity.items.issue "です。 "Issued receipt #"と表示されます。
+  "app.screen.activity.items.location": "場所 "です。 ",
+  "app.screen.activity.items.mins": "分 "です。
+  "app.screen.activity.items.newBill": "New Bill "です。
+  "app.screen.activity.items.newBooking": "New Booking"
+  "app.screen.activity.items.paid": "Paid:"(ペイド)です。
+  "app.screen.activity.items.payment": "支払い方法 ",
+  "app.screen.activity.items.rescheduled": "rescheduled",
+  "app.screen.activity.items.sentEmail": "Sent Email"
+  "app.screen.activity.items.sentEmailTo": "Sent Email To",
+  "app.screen.activity.items.sentSms": "Sent SMS"。
+  "app.screen.activity.items.sentSmsTo": "Sent SMS to "となっています。
+  "app.screen.activity.items.subject "です。 "件名 ",
+  "app.screen.activity.items.to": "To:"
+  "app.screen.activity.items.toStaff "です。 "スタッフへ ",
+  "app.screen.activity.items.with": "with "です。
+  "app.screen.activity.none": "None"
+  "app.screen.activity.ordered "です。 "新コースを注文 "しました。
+  "app.screen.activity.recEmail": "Received Email"
+  "app.screen.activity.recSMS": "受信したSMS"。
+  "app.screen.activity.rescheduled "です。 "Rescheduled Appointment"(予約済みのアポイントメント)。
+  "app.screen.activity.resized": "Resized Appointment"(リサイズされたアポイントメント)。
+  "app.screen.activity.sentEmail": "Sent E-mail "のことです。
+  "app.screen.activity.sentSMS": "Sent SMS"。
+  "app.screen.activity.withdrawn": "Withdrawn From Balance "の略。
+  "app.screen.bookings.addNewSale.add "です。 "Add Item"（アイテムの追加）です。
+  "app.screen.bookings.addNewSale.addItem": "Add Item"（アイテムの追加）です。
+  "app.screen.bookings.addNewSale.charge "です。 "Charge "です。
+  "app.screen.bookings.addNewSale.checkout": "Checkout"（チェックアウト）です。
+  "app.screen.bookings.addNewSale.empty": "ご注文は空です。 You haven't added any items yet "と表示されます。
+  "app.screen.bookings.addNewSale.items "です。 "Items"（アイテム）です。
+  "app.screen.bookings.addNewSale.payment": "Payments "です。
+  "app.screen.bookings.addNewSale.planes "です。 "有料プラン "のことです。
+  "app.screen.bookings.addNewSale.product "です。 "Product"（製品）です。
+  "app.screen.bookings.addNewSale.selectClient": "Select a client "と表示されます。
+  "app.screen.bookings.addNewSale.services "です。 "サービス "です。
+  "app.screen.bookings.addNewSale.total": "Total:",
+  "app.screen.bookings.addNewSale.vouchers "です。 "Vouchers "です。
+  "app.screen.bookings.addProductScreen.add "です。 "Add Product"（製品の追加）。
+  "app.screen.bookings.agendaItems.busy "です。 "Busy time "ですね。
+  "app.screen.bookings.agendaItems.mins "です。 "分 "です。
+  "app.screen.bookings.appointment.addAppConfirm "です。 "新規アポイントメントの追加"
+  "app.screen.bookings.appointment.addCard": "Add Card"（カードの追加）です。
+  "app.screen.bookings.appointment.addCreditDebit": "Add Credit / Debit Card"（クレジット/デビットカードの追加）。
+  "app.screen.bookings.appointment.addService "です。 "Add service "の略。
+  "app.screen.bookings.appointment.afterStart": "Please enter a time after the appointment start time "と表示されます。
+  "app.screen.bookings.appointment.appAdded": "Appointment Successfully Added. "と表示されます。
+  "app.screen.bookings.appointment.appDetails "です。 "Appointment details "をご覧ください。
+  "app.screen.bookings.appointment.appDuration": "予約時間が" より小さい
+  "app.screen.bookings.appointment.appDuration2 "です。 " 分です。 別の終了時刻を選択してください」と表示されました。
+  "app.screen.bookings.appointment.cancel "です。 "Cancel "です。
+  "app.screen.bookings.appointment.cancelApp": "Cancel Appointment"(予約のキャンセル)です。
+  "app.screen.bookings.appointment.cancelSucc": "キャンセル成功 "です。
+  "app.screen.bookings.appointment.cancelled": "CANCELLED "です。
+  "app.screen.bookings.appointment.cardNr": "CARD NUMBER"（カード番号）です。
+  "app.screen.bookings.appointment.checkout "です。 "Checkout"（チェックアウト）です。
+  "app.screen.bookings.appointment.close": "Close "です。
+  "app.screen.bookings.appointment.confirm "です。 "Are you sure? "と言われました。
+  "app.screen.bookings.appointment.confirmBlocked": "新しいブロックタイムの追加"。
+  "app.screen.bookings.appointment.confirmEdit": "アポイントメントの編集 "です。
+  "app.screen.bookings.appointment.confirmResch": "Rescheduling appointment"（予約の変更）です。
+  "app.screen.bookings.appointment.creditDebit": "クレジット/デビットカード」です。
+  "app.screen.bookings.appointment.custom": "カスタム "です。
+  "app.screen.bookings.appointment.date": "Date:" となっています。
+  "app.screen.bookings.appointment.datesBooked": "Selected Dates are already able to be booking. 新しい日付を選択してください」と表示されます。
+  "app.screen.bookings.appointment.duration": "Duration"（期間）です。 ",
+  "app.screen.bookings.appointment.durationSmall": "予約時間が少なすぎる。 別の時間帯を選択してください」とのことです。
+  "app.screen.bookings.appointment.editApp "です。 "Edit Appointment"（予約の編集）です。
+  "app.screen.bookings.appointment.editSucc": "Appointment Successfully Edited. "と表示されます。
+  "app.screen.bookings.appointment.endTime": "End Time: ",
+  "app.screen.bookings.appointment.holderName": "card holder name"（カードホルダー名）。
+  "app.screen.bookings.appointment.internetMissing "です。 "Internet Banking View, missing fields..."
+  "app.screen.bookings.appointment.mins "です。 "分 "です。
+  "app.screen.bookings.appointment.missingInput": "いくつかのインプットが欠けています。 ユーザーとサービスが選択されていることを確認する」。
+  "app.screen.bookings.appointment.moreOps "です。 "より多くの選択肢"。
+  "app.screen.bookings.appointment.msgSent": "Message sent."。
+  "app.screen.bookings.appointment.newApp": "New Appointment"
+  "app.screen.bookings.appointment.newBlocked": "New Blocked Time "の略です。
+  "app.screen.bookings.appointment.nextTimeModal": "The next available time is ",
+  "app.screen.bookings.appointment.nextTimeModal2 "です。 ". 開始時刻をそれに合わせますか」。
+  "app.screen.bookings.appointment.no "です。 "No "です。
+  "app.screen.bookings.appointment.none": "None"
+  "app.screen.bookings.appointment.notes "です。 "Notes "です。
+  "app.screen.bookings.appointment.outsideShift": "選ばれし時間 "は、シフトタイムの外にある。 別の時間帯を選択してください」とのことです。
+  "app.screen.bookings.appointment.paid "です。 "PAID "です。
+  "app.screen.bookings.appointment.pay "です。 "Pay "ですね。
+  "app.screen.bookings.appointment.reminder "です。 "Reminder "です。
+  "app.screen.bookings.appointment.reminder10Min "です。 "10分前"
+  "app.screen.bookings.appointment.reminder1Day "です。 "1日前 "のことです。
+  "app.screen.bookings.appointment.reminder1Hr "です。 "1時間前"
+  "app.screen.bookings.appointment.reminder30Min "です。 "30分前 "となっています。
+  "app.screen.bookings.appointment.reminderBody "です。 "This is a reminder for your appoitnment on "という言葉があります。
+  "app.screen.bookings.appointment.reminderBody2 "です。 "で、「。
+  "app.screen.bookings.appointment.reminderDueTime": "Appointment due time "です。
+  "app.screen.bookings.appointment.reminderMins": "30分前 "となっています。
+  "app.screen.bookings.appointment.reminderSubject": "Appointment reminder"
+  "app.screen.bookings.appointment.replaceClient": "Replace client "です。
+  "app.screen.bookings.appointment.rescheduleApp"。 "Reschedule Appointment"（予約の変更）。
+  "app.screen.bookings.appointment.save": "Save "です。
+  "app.screen.bookings.appointment.searchClient": "電話、メール、名前で検索"。
+  "app.screen.bookings.appointment.searchService "です。 "サービスを名前で検索"。
+  "app.screen.bookings.appointment.selectClient": "Select a client "と表示されます。
+  "app.screen.bookings.appointment.selectPayment": "Select your payment method "を選択してください。
+  "app.screen.bookings.appointment.selectService "です。 "Select a service"（サービスを選ぶ）。
+  "app.screen.bookings.appointment.sendRem": "Send Reminder"（リマインダーの送信）です。
+  "app.screen.bookings.appointment.services "です。 "サービス "です。
+  "app.screen.bookings.appointment.startTime": "Start Time: ",
+  "app.screen.bookings.appointment.timeBooked "です。 "この時間はすでに予約されています。 別の時間帯を選択してください」とのことです。
+  "app.screen.bookings.appointment.timeBookedModal "です。 "時間はすでに予約されています"。
+  "app.screen.bookings.appointment.title": "Title"(タイトル)です。
+  "app.screen.bookings.appointment.voucher "です。 "Insert Voucher Code"(バウチャーコードの挿入)。
+  "app.screen.bookings.appointment.yes "です。 "Yes "と答えました。
+  "app.screen.bookings.newApp "です。 "New Appointment"
+  "app.screen.bookings.newBlocked": "New Blocked Time "の略です。
+  "app.screen.bookings.newSale": "New Sale "です。
+  "app.screen.bookings.noApp "です。 "この日の予約はありません"。
+  "app.screen.consentForms.list.formSigned": "Form signed successfully!"と表示されます。
+  "app.screen.consentForms.list.header "です。 "Consent forms "のことです。
+  "app.screen.consentForms.list.search "です。 "電話、メール、名前で検索"。
+  "app.screen.consentForms.list.sign "です。 "Sign "です。
+  "app.screen.contactSupport.ContactSupport"。 "コンタクトサポート "とは
+  "app.screen.contacts.Accept": "Accept "です。
+  "app.screen.contacts.Address1": "Address 1 "です。
+  "app.screen.contacts.Address2 "です。 "Address 2 "です。
+  "app.screen.contacts.Contacts "です。 "Contacts"(コンタクト)です。
+  "app.screen.contacts.Deny "です。 "Deny "と表示されます。
+  "app.screen.contacts.Facebook"。 "Facebook "のことです。
+  "app.screen.contacts.Height": "Height"（高さ）です。
+  "app.screen.contacts.ImportContacts "を参照してください。 "Import contacts"
+  "app.screen.contacts.Instagram "です。 "Instagram "です。
+  "app.screen.contacts.Name": "Name"(名前)です。
+  "app.screen.contacts.None": "None"
+  "app.screen.contacts.Notes"。 "Notes "です。
+  "app.screen.contacts.Pinterest"。 "Pinterest "です。
+  "app.screen.contacts.Postcode1 "です。 "Postcode 1 "のことです。
+  "app.screen.contacts.Postcode2 "です。 "Postcode 2 "のことです。
+  "app.screen.contacts.SelectAll": "Select all "と表示されます。
+  "app.screen.contacts.Surname": "Surname"(姓)です。
+  "app.screen.contacts.Title": "Title"(タイトル)です。
+  "app.screen.contacts.Twitter"。 "Twitter "のことです。
+  "app.screen.contacts.Website": "Webサイト "です。
+  "app.screen.contacts.addContact": "Add contact"（コンタクトの追加）。
+  "app.screen.contacts.behaviorNotes "です。 "Behaviour notes "です。
+  "app.screen.contacts.behaviorStars "です。 "Behaviour stars "です。
+  "app.screen.contacts.birthday": "Select a birthday"
+  "app.screen.contacts.camBrowse "です。 "あなたの写真をブラウズする"。
+  "app.screen.contacts.camCancel": "Cancel "です。
+  "app.screen.contacts.camRemove "です。 "Remove "です。
+  "app.screen.contacts.camUse "です。 "カメラを使う"。
+  "app.screen.contacts.compName": "会社名 "です。
+  "app.screen.contacts.compPosition "です。 "カンパニー・ポジション "です。
+  "app.screen.contacts.contactAdded": "Contact added successfully!"と表示されます。
+  "app.screen.contacts.contactEdited": "Contact edited successfully!"と表示されます。
+  "app.screen.contacts.contactPermissions": "連絡先を見る必要があります。""インポートできます
+  "app.screen.contacts.details.Accept": "Accept "です。
+  "app.screen.contacts.details.Activity "です。 "Activity "です。
+  "app.screen.contacts.details.All": "All "です。
+  "app.screen.contacts.details.AllBookings "です。 "All Bookings"（すべての予約）。
+  "app.screen.contacts.details.Apply": "Apply "をクリックしてください。
+  "app.screen.contacts.details.Balance": "Balance"（バランス）。
+  "app.screen.contacts.details.Booked "です。 "Booked"
+  "app.screen.contacts.details.Bookings "です。 "Booking",
+  "app.screen.contacts.details.Canceled "となっています。 "Canceled"(キャンセル)となっています。
+  "app.screen.contacts.details.Deny "を使用しています。 "Deny "と表示されます。
+  "app.screen.contacts.details.Edit "です。 "Edit"（編集）です。
+  "app.screen.contacts.details.Email "です。 "Eメール "です。
+  "app.screen.contacts.details.Female": "Female "です。
+  "app.screen.contacts.details.Filters": "Filters "です。
+  "app.screen.contacts.details.Forms "を参照してください。 "Forms "です。
+  "app.screen.contacts.details.Gender": "Gender "です。
+  "app.screen.contacts.details.Info": "Info "です。
+  "app.screen.contacts.details.InvoiceItems "を参照してください。 "Invoice Items" (インボイスアイテム)
+  "app.screen.contacts.details.Invoices "になります。 "Invoices"（インボイス）。
+  "app.screen.contacts.details.Male": "男性 "です。
+  "app.screen.contacts.details.None": "None"
+  "app.screen.contacts.details.Notes"。 "Notes "です。
+  "app.screen.contacts.details.Outstanding": "アウトスタンディング "です。
+  "app.screen.contacts.details.Paid "です。 "Paid "を使用しています。
+  "app.screen.contacts.details.Phone "です。 "Phone "です。
+  "app.screen.contacts.details.Qty": "Qty "です。
+  "app.screen.contacts.details.TotalSales": "Total Sales "の略。
+  "app.screen.contacts.details.Unknown": "Unknown "です。
+  "app.screen.contacts.details.addPayment": "Added direct debit payment "となっています。
+  "app.screen.contacts.details.bodyComp": "体組成記録の追加"。
+  "app.screen.contacts.details.bodyTreatment "です。 "Added Body Treatment Record "のことです。
+  "app.screen.contacts.details.booked": "Booked Appointment"（予約済みのアポイントメント）です。
+  "app.screen.contacts.details.cancel "です。 "キャンセルされたアポイントメント"。
+  "app.screen.contacts.details.cancelledMandate": "Cancelled direct debit mandate"（キャンセルされたダイレクトデビットマンデート）。
+  "app.screen.contacts.details.changed": "Changed Appointment Status"（予約状況の変更）です。
+  "app.screen.contacts.details.clinicNote "です。 "Added Clinic Note "です。
+  "app.screen.contacts.details.consent": "Signed Consent Form"（署名された同意書）です。
+  "app.screen.contacts.details.createdMandate": "Created direct debit mandate"（ダイレクトデビット・マンデートの作成）。
+  "app.screen.contacts.details.deletedMandate": "Deleted direct debit mandate "の略。
+  "app.screen.contacts.details.deposited": "Deposited Into Balance"
+  "app.screen.contacts.details.emailPrefs": "Email Notifications Preferences"（メール通知の設定）です。
+  "app.screen.contacts.details.extStorage": "External storage permission"
+  "app.screen.contacts.details.extStorageDesc": "アプリは、フォームを端末に保存するために、外部ストレージへのアクセスを必要としています。"
+  "app.screen.contacts.details.issued": "Issued Receipt"（発行されたレシート）です。
+  "app.screen.contacts.details.later "です。 "Ask me later "です。
+  "app.screen.contacts.details.noBookingsDesc": "チェックアウト機能を使用して、このお客様のために新しい販売を作成してください"。
+  "app.screen.contacts.details.noHistory": "No Bookings History "と表示されます。
+  "app.screen.contacts.details.ordered": "新コースを注文 "しました。
+  "app.screen.contacts.details.recEmail": "Received Email"
+  "app.screen.contacts.details.recSMS "です。 "受信したSMS"。
+  "app.screen.contacts.details.rejectedPermission": "Can't open form! App doesn't have permission!"と表示されます。
+  "app.screen.contacts.details.rescheduled": "Rescheduled Appointment"(予約済みのアポイントメント)。
+  "app.screen.contacts.details.resized": "Resized Appointment"(リサイズされたアポイントメント)。
+  "app.screen.contacts.details.sentEmail": "Sent E-mail "のことです。
+  "app.screen.contacts.details.sentSMS": "Sent SMS"。
+  "app.screen.contacts.details.smsPrefs": "SMS Notifications Preferences"（SMS通知の設定）です。
+  "app.screen.contacts.details.withdrawn": "Withdrawn From Balance "の略。
+  "app.screen.contacts.discount "です。 "Discount value "の略。
+  "app.screen.contacts.editContact": "Edit contact"（連絡先の編集）です。
+  "app.screen.contacts.email": "Email Address "を入力します。
+  "app.screen.contacts.emailApp "です。 "Email - Appointments"
+  "app.screen.contacts.emailMark": "Eメール - マーケティング "です。
+  "app.screen.contacts.emailOth "です。 "Eメール - その他"
+  "app.screen.contacts.emailPurch "です。 "Email - Purchases "を参照してください。
+  "app.screen.contacts.group": "Assign to a group "という言葉があります。
+  "app.screen.contacts.homeNr": "自宅の電話番号 "です。
+  "app.screen.contacts.import": "Import "です。
+  "app.screen.contacts.insCard": "保険証番号 "のことです。
+  "app.screen.contacts.insComp": "Insurance Company "です。
+  "app.screen.contacts.later "です。 "Ask me later "です。
+  "app.screen.contacts.loyalty "です。 "ロイヤリティ・カテゴリー"。
+  "app.screen.contacts.news "です。 "Subscribe to newsletter (MailChimp) "と表示されます。
+  "app.screen.contacts.note.Cancel "です。 "Cancel "です。
+  "app.screen.contacts.note.Contact "です。 "連絡先 "です。
+  "app.screen.contacts.note.Created": "Created"(作成)です。
+  "app.screen.contacts.note.Modified": "Modified"(修正)です。
+  "app.screen.contacts.note.Never "です。 "Never "ですね。
+  "app.screen.contacts.note.Note "を参照してください。 "Note"（ノート）です。
+  "app.screen.contacts.note.NoteContent": "ノートの内容 "です。
+  "app.screen.contacts.note.Save": "Save "です。
+  "app.screen.contacts.note.addNoteToast "です。 "Please add a note. "と表示されます。
+  "app.screen.contacts.note.cancelEdit": "Canceled edit!"
+  "app.screen.contacts.note.editNote "です。 "Edit Note "です。
+  "app.screen.contacts.note.header "です。 "Add Note "です。
+  "app.screen.contacts.note.notFound "です。 "Notes not found "と表示されます。
+  "app.screen.contacts.note.noteSucc": "Note successfully edited!"と表示されます。
+  "app.screen.contacts.notify": "連絡先がインポートされたらお知らせします！"。
+  "app.screen.contacts.phone "です。 "携帯電話の番号 "です。
+  "app.screen.contacts.rejected "となっています。 "許可なく連絡先をインポートすることはできません！"
+  "app.screen.contacts.save": "Save "です。
+  "app.screen.contacts.search "です。 "電話、メール、名前で検索"。
+  "app.screen.contacts.smsApp "です。 "SMS - Appointments "です。
+  "app.screen.contacts.smsMark "です。 "SMS - マーケティング "です。
+  "app.screen.contacts.smsOth "です。 "SMS - Other "です。
+  "app.screen.contacts.smsPurch "です。 "SMS - Purchases "です。
+  "app.screen.contacts.successful": "Contacts imported successfully!"
+  "app.screen.contacts.warnNotes": "Warning Notes "のことです。
+  "app.screen.contacts.workNr": "仕事用の電話番号 "です。
+  "app.screen.couponCodes.Availability": "Availability "です。
+  "app.screen.couponCodes.AvailableFrom": "Available from "となっています。
+  "app.screen.couponCodes.AvailableTo": "Available to "となっています。
+  "app.screen.couponCodes.Cancel "です。 "Cancel "です。
+  "app.screen.couponCodes.Code "です。 "Code "です。
+  "app.screen.couponCodes.CouponCodes "です。 "Coupon codes"（クーポンコード）です。
+  "app.screen.couponCodes.Discount": "Discount"（割引）です。
+  "app.screen.couponCodes.LearnMore "です。 "Learn More "をクリックしてください。
+  "app.screen.couponCodes.No "を参照してください。 "No "です。
+  "app.screen.couponCodes.PercentageOff": "Percentage off"
+  "app.screen.couponCodes.Send": "Send "です。
+  "app.screen.couponCodes.SingleUse "を使用しています。 "シングルユース "です。
+  "app.screen.couponCodes.Yes "です。 "Yes "と答えました。
+  "app.screen.couponCodes.add "です。 "Add Coupon Code"(クーポンコードの追加)です。
+  "app.screen.couponCodes.description "を参照してください。 "Clinic Software Proを有効にすることで、クライアントにClinic Softwareのマーケットプレイスからオンラインでクーポンを購入させたり、直接予約リンクを経由させたりすることができます。"
+  "app.screen.couponCodes.heading": "クリニックソフトプラス "でクーポン券のネット販売で売上アップ
+  "app.screen.couponCodes.share "です。 "Your Voucher is "と表示されます。
+  "app.screen.couponCodes.succ "です。 "Coupon added successfully!"と表示されます。
+  "app.screen.helpCenter.AddProduct": "Add Product" (製品の追加)です。
+  "app.screen.helpCenter.AllLocations "です。 "すべてのロケーション"
+  "app.screen.helpCenter.Barcode": "Barcode "です。
+  "app.screen.helpCenter.BuyExcl "です。 "Buy Price(Excl.Tax) "と表示されます。
+  "app.screen.helpCenter.BuyIncl "です。 "Buy Price(Incl. Tax) "と表示されます。
+  "app.screen.helpCenter.Cancel"。 "Cancel "です。
+  "app.screen.helpCenter.Category "を参照してください。 "Category "を参照してください。
+  "app.screen.helpCenter.Delete"。 "Delete "を使用しています。
+  "app.screen.helpCenter.Description": "Description"（説明）です。
+  "app.screen.helpCenter.Edit "です。 "Edit"（編集）です。
+  "app.screen.helpCenter.EditProduct "です。 "Edit Product"（製品の編集）です。
+  "app.screen.helpCenter.ExpiringDate": "Expiring Date",
+  "app.screen.helpCenter.HelpCenter "です。 "Help Center "のことです。
+  "app.screen.helpCenter.Location"。 "Location "という言葉があります。
+  "app.screen.helpCenter.LotNumber "を参照してください。 "Lot Number "の略です。
+  "app.screen.helpCenter.MaximumStock "を参照してください。 "Maximum Stock "の略。
+  "app.screen.helpCenter.MinimumStock "を参照してください。 "Minimum Stock "の略。
+  "app.screen.helpCenter.ProductDetails "を参照してください。 "製品の詳細 "です。
+  "app.screen.helpCenter.ProductSaved": "Product saved "です。
+  "app.screen.helpCenter.Products "を参照してください。 "プロダクツ "です。
+  "app.screen.helpCenter.SKU": "SKU "を使用しています。
+  "app.screen.helpCenter.Save": "Save "です。
+  "app.screen.helpCenter.SellExcl "です。 "売り出し価格（税抜）」。
+  "app.screen.helpCenter.SellIncl "です。 "販売価格（税抜）」。
+  "app.screen.helpCenter.Size": "サイズ "のことです。
+  "app.screen.helpCenter.Stock "を参照してください。 "ストック "です。
+  "app.screen.helpCenter.TaxRate "を参照してください。 "Tax Rate",
+  "app.screen.helpCenter.Title": "Title"(タイトル)です。
+  "app.screen.helpCenter.Unit"。 "ユニット "です。
+  "app.screen.helpCenter.cantDelete "です。 "Couldn't delete product!"と表示されました。
+  "app.screen.helpCenter.confirmDelete": "Are you sure you want to delete the product? "と表示されます。
+  "app.screen.helpCenter.succDelete "です。 "Product deleted successfully "と表示されます。
+  "app.screen.lides.Add"。 "Add "を選択します。
+  "app.screen.lides.AddLead "です。 "Add lead "です。
+  "app.screen.leads.Address "です。 "Address"(アドレス)。
+  "app.screen.leads.Amount"。 "Amount",
+  "app.screen.leads.DEALSTotal": "DEALS｜Total",
+  "app.screen.lides.Date"。 "Date"(デイト)です。
+  "app.screen.leads.DealLocation": "Deal location "です。
+  "app.screen.leads.DealOwner "です。 "Deal owner "です。
+  "app.screen.leads.DealSource": "Deal source "です。
+  "app.screen.leads.DealStage": "Deal stage "です。
+  "app.screen.leads.Deals"。 "Deals "です。
+  "app.screen.lides.Delete"。 "Delete "を使用しています。
+  "app.screen.lides.Description": "Description"（説明）です。
+  "app.screen.lides.details "です。 "詳細 "をご覧ください。
+  "app.screen.leads.EditLead "を参照してください。 "Edit Lead"（リードの編集）です。
+  "app.screen.leads.Interests"。 "Interests "です。
+  "app.screen.leads.Leads "です。 "Leads "です。
+  "app.screen.leads.Name": "Name"(名前)です。
+  "app.screen.leads.NoDeals "です。 "No Deals "です。
+  "app.screen.lides.None"。 "None"
+  "app.screen.leads.Postcode "です。 "Postcode"(ポストコード)。
+  "app.screen.lides.Save "です。 "Save "です。
+  "app.screen.leads.Search "です。 "電話、メール、名前で検索"。
+  "app.screen.leads.SelectAll"。 "Select all "と表示されます。
+  "app.screen.leads.Surname": "Surname"(姓)です。
+  "app.screen.leads.birthday "です。 "Birthday "です。
+  "app.screen.lides.confirmDelete": "Are you sure you want to delete the lead? "と言われました。
+  "app.screen.leads.details.About": "アバウト "ですね。
+  "app.screen.leads.details.Activity "です。 "Activity "です。
+  "app.screen.leads.details.Address": "Address"(アドレス)。
+  "app.screen.leads.details.All": "All "です。
+  "app.screen.leads.details.Amount": "Amount",
+  "app.screen.leads.details.Apply": "Apply "をクリックしてください。
+  "app.screen.leads.details.Cancel "です。 "Cancel "です。
+  "app.screen.leads.details.Date": "Date"(デイト)です。
+  "app.screen.leads.details.DealLocation": "Deal location "です。
+  "app.screen.leads.details.DealOwner": "Deal owner "です。
+  "app.screen.leads.details.DealSource": "Deal source "です。
+  "app.screen.leads.details.DealStage": "Deal stage "です。
+  "app.screen.leads.details.Description": "Description"（説明）です。
+  "app.screen.leads.details.Download"。 "ダウンロード "してください。
+  "app.screen.leads.details.Edit "です。 "Edit"（編集）です。
+  "app.screen.leads.details.Filters"。 "Filters "です。
+  "app.screen.leads.details.MarkPaid": "Mark as paid"
+  "app.screen.leads.details.No": "No "です。
+  "app.screen.leads.details.None": "None"
+  "app.screen.leads.details.Postcode "です。 "Postcode"(ポストコード)。
+  "app.screen.leads.details.Print"。 "プリント "のことです。
+  "app.screen.leads.details.Quotes "です。 "Quotes "を使用しています。
+  "app.screen.leads.details.Unknown": "Unknown "です。
+  "app.screen.leads.details.View"。 "View "を使用しています。
+  "app.screen.leads.details.Yes"。 "Yes "と答えました。
+  "app.screen.leads.details.addPayment": "Added direct debit payment "となっています。
+  "app.screen.leads.details.birthday": "Birthday "です。
+  "app.screen.leads.details.bodyComp": "体組成記録の追加"。
+  "app.screen.leads.details.bodyTreatment "です。 "Added Body Treatment Record "のことです。
+  "app.screen.leads.details.booked": "Booked Appointment"（予約済みのアポイントメント）です。
+  "app.screen.leads.details.cancel "です。 "キャンセルされたアポイントメント"。
+  "app.screen.leads.details.cancelledMandate": "Cancelled direct debit mandate"（キャンセルされたダイレクトデビットマンデート）。
+  "app.screen.leads.details.changed": "Changed Appointment Status"（予約状況の変更）です。
+  "app.screen.leads.details.clinicNote "です。 "Added Clinic Note "です。
+  "app.screen.leads.details.consent": "Signed Consent Form"（署名された同意書）です。
+  "app.screen.leads.details.createdMandate": "Created direct debit mandate"（ダイレクトデビット・マンデートの作成）。
+  "app.screen.leads.details.deletedMandate": "Deleted direct debit mandate "の略。
+  "app.screen.leads.details.deposited": "Deposited Into Balance"
+  "app.screen.leads.details.email": "Email Address "を入力します。
+  "app.screen.leads.details.issued": "Issued Receipt"（発行されたレシート）です。
+  "app.screen.leads.details.ordered": "新コースを注文 "しました。
+  "app.screen.leads.details.phone "です。 "電話番号 "です。
+  "app.screen.leads.details.recEmail": "Received Email"
+  "app.screen.leads.details.recSMS": "受信したSMS"。
+  "app.screen.leads.details.rescheduled": "Rescheduled Appointment"(予約済みのアポイントメント)。
+  "app.screen.leads.details.resized": "Resized Appointment"(リサイズされたアポイントメント)。
+  "app.screen.leads.details.sentEmail": "Sent E-mail "のことです。
+  "app.screen.leads.details.sentSMS": "Sent SMS"。
+  "app.screen.leads.details.vat "です。 "Vat exempt eligible "という言葉があります。
+  "app.screen.leads.details.withdrawn": "Withdrawn From Balance "の略。
+  "app.screen.leads.email"。 "Email Address "を入力します。
+  "app.screen.lides.failDelete "です。 "Couldn't delete lead!"と表示されました。
+  "app.screen.lides.failUpdate": "Couldn't update lead!"と言われました。
+  "app.screen.leads.noSchedDeals "です。 "You have no scheduled deals in "と表示されます。
+  "app.screen.leads.phone "です。 "電話番号 "です。
+  "app.screen.lides.succDelete "です。 "Lead deleted successfully!"
+  "app.screen.lides.succLead "です。 "Lead added successfully!"と表示されます。
+  "app.screen.location.AddLocation": "Add Location "を選択します。
+  "app.screen.location.AddressLine1": "Address Line 1 "のことです。
+  "app.screen.location.AddressLine2": "アドレスライン2 "です。
+  "app.screen.location.BillTitle": "Bill Title"（ビルタイトル）です。
+  "app.screen.location.Cancel "です。 "Cancel "です。
+  "app.screen.location.CenterReceipts "です。 "センターレシート "です。
+  "app.screen.location.Clinic "です。 "クリニック "です。
+  "app.screen.location.Color": "カラー "です。
+  "app.screen.location.Delete "です。 "Delete "を使用しています。
+  "app.screen.location.Edit "です。 "Edit"（編集）です。
+  "app.screen.location.EditLocation "です。 "Edit Location "を選択します。
+  "app.screen.location.friday "です。 "Friday "です。
+  "app.screen.location.LocationType": "Location Type"。
+  "app.screen.location.Locations "を参照してください。 "Locations "を参照してください。
+  "app.screen.location.LoyaltyPoints "を参照してください。 "Enable Loyalty Points"（ロイヤリティポイントの有効化）。
+  "app.screen.location.Monday"。 "Monday "です。
+  "app.screen.location.OnlineBooking "です。 "Enable Online Booking"（オンライン予約の有効化）。
+  "app.screen.location.Phone "です。 "電話番号 "です。
+  "app.screen.location.Postcode "です。 "Postcode"(ポストコード)。
+  "app.screen.location.PrintReceipts "です。 "Print Receipts"（レシートの印刷）です。
+  "app.screen.location.ReceiptFooter "です。 "レシートフッター "です。
+  "app.screen.location.ReceiptHeader": "Receipt header "のことです。
+  "app.screen.location.Salon "です。 "Salon "です。
+  "app.screen.location.saturday "です。 "Saturday "です。
+  "app.screen.location.Save "です。 "Save "です。
+  "app.screen.location.Spa "です。 "Spa "です。
+  "app.screen.location.sunday "です。 "日曜日 "です。
+  "app.screen.location.Thursday": "木曜日 "です。
+  "app.screen.location.Title": "Title"(タイトル)です。
+  "app.screen.location.Tuesday "です。 "Tuesday "です。
+  "app.screen.location.VATNo": "VAT No. "となります。
+  "app.screen.location.Website "です。 "Webサイト "です。
+  "app.screen.location.Wednesday"。 "Wednesday "です。
+  "app.screen.location.succDelete "です。 "Location deleted successfully "と表示されます。
+  "app.screen.location.succEdit "です。 "Location edited successfully "と表示されます。
+  "app.screen.location.succLocation": "Location successfully added "と表示されます。
+  "app.screen.marketing.BlastDesc": "ブラストメッセージ "で顧客との関係を深めよう 既製のテンプレートから選んでも、自分で作っても構いません」。
+  "app.screen.marketing.BlastMessages "です。 "ブラストメッセージ"。
+  "app.screen.marketing.Cancel "です。 "Cancel "です。
+  "app.screen.marketing.ChooseClients"。 "Choose Clients"
+  "app.screen.marketing.ChooseServices "です。 "Choose Services"
+  "app.screen.marketing.clients "です。 "クライアント "です。
+  "app.screen.marketing.GoBack "です。 "Go back "ですね。
+  "app.screen.marketing.LearnMore "です。 "Learn More "をクリックしてください。
+  "app.screen.marketing.Marketing "です。 "Marketing "です。
+  "app.screen.marketing.Message "です。 "メッセージ "です。
+  "app.screen.marketing.Overview "を参照してください。 "Overview "をご覧ください。
+  "app.screen.marketing.OverviewDesc": "あなたが利用できる強力な自動化されたマーケティングツールのすべてを学ぶ"。
+  "app.screen.marketing.Search "です。 "サービスを名前で検索"。
+  "app.screen.marketing.SmartCampaigns "です。 "Smart Campaigns "を開催します。
+  "app.screen.marketing.SmartDesc "です。 "自動送信キャンペーンを設定し、ブラストでグループ全体にリーチする"
+  "app.screen.marketing.Submit": "Submit"（提出）です。
+  "app.screen.marketing.description": "Clinic Software Proを有効にすることで、クライアントにClinic Softwareのマーケットプレイスからオンラインでクーポンを購入させたり、直接予約リンクを経由させたりすることができます。"
+  "app.screen.marketing.heading "です。 "クリニックソフトプラス "でクーポン券のネット販売で売上アップ
+  "app.screen.marketing.placeholder": "ここにメッセージを書いてください..."。
+  "app.screen.marketing.selectClient": "Please select a client "と表示されます。
+  "app.screen.marketing.selectService"。 "Please select a service "と表示されます。
+  "app.screen.marketing.sent": "ブラストメッセージをクライアントに送信しました。"
+  "app.screen.marketing.writeMsg": "Please write a message. "と書かれています。
+  "app.screen.meetingForm.Cancel "です。 "Cancel "です。
+  "app.screen.meetingForm.Continue "です。 "Continue "ですね。
+  "app.screen.meetingForm.CreateForm "です。 "Create Meeting Form"
+  "app.screen.meetingForm.DescriptionPlaceholder": "招待メッセージの説明 "です。
+  "app.screen.meetingForm.Email "です。 "Eメール "です。
+  "app.screen.meetingForm.FirstName": "First Name"(ファーストネーム)。
+  "app.screen.meetingForm.Headline "を参照してください。 "Headline"
+  "app.screen.meetingForm.InviteDescription": "Invite Description" (招待状の説明)
+  "app.screen.meetingForm.InviteSubject": "Invite Subject"（招待状）。
+  "app.screen.meetingForm.LastName": "Last Name"(ラストネーム)。
+  "app.screen.meetingForm.Location"。 "Location "という言葉があります。
+  "app.screen.meetingForm.MeetingHeadline "です。 "Meeting Headline "です。
+  "app.screen.meetingForm.MeetingLink "です。 "Meeting Link "です。
+  "app.screen.meetingForm.MeetingName": "Meeting Name"（ミーティング・ネーム）です。
+  "app.screen.meetingForm.Name": "Name"(名前)です。
+  "app.screen.meetingForm.Save": "Save "です。
+  "app.screen.meetingForm.Staff "です。 "スタッフ "です。
+  "app.screen.meetingForm.StepAVAILABILITY": "ステップ3：AVAILABILITY "です。
+  "app.screen.meetingForm.StepCONFIGURATION": "Step 2: CONFIGURATION "をご覧ください。
+  "app.screen.meetingForm.StepDETAILS "です。 "ステップ1：DETAILS"。
+  "app.screen.meetingForm.StepQUESTIONS "です。 "Step 4: FORM QUESTIONS "をご覧ください。
+  "app.screen.meetingForm.SubjectPlaceholder": "Invite message subject"（招待メッセージの件名）。
+  "app.screen.meetingForm.autoSubmit": "すべてのフィールドが事前に入力されているときにフォームを自動送信する"
+  "app.screen.meetingForm.days"。 "days "です。
+  "app.screen.meetingForm.hours "です。 "hours "です。
+  "app.screen.meetingForm.minNotice": "最低通知時間"
+  "app.screen.meetingForm.minutes"。 "分 "です。
+  "app.screen.meetingForm.prePopulate": "Pre-populate fields with known values "という言葉があります。
+  "app.screen.meetingForm.privacy": "Privacy and consent (GDPR) "を参照してください。
+  "app.screen.meetingForm.startTime": "Start time increment "の略。
+  "app.screen.meetingForm.thisWeek": "今週と来週 "です。
+  "app.screen.meetingForm.toastFail": "Could not create meeting form "と表示されました。
+  "app.screen.meetingForm.toastSucc": "Meeting Form created successfully "と表示されます。
+  "app.screen.meetingForm.weeks "を参照してください。 "Weeks "です。
+  "app.screen.meetingForm.whenMeeting "です。 "会議が予定できる時期 "について
+  "app.screen.menu.Activity "です。 "Activity "です。
+  "app.screen.menu.Bookings "です。 "Booking",
+  "app.screen.menu.clients "です。 "クライアント（最近追加されたもの）"です。
+  "app.screen.menu.Contacts "です。 "Contacts"(コンタクト)です。
+  "app.screen.menu.features "を参照してください。 "Features "をご覧ください。
+  "app.screen.menu.Logout "になります。 "Logout"（ログアウト）です。
+  "app.screen.menu.MyProfile "です。 "私のプロフィール "です。
+  "app.screen.menu.Pro "です。 "Pro "です。
+  "app.screen.menu.Search "です。 "検索 "してみてください。
+  "app.screen.menu.SearchDescription": "クライアント名、携帯電話、電子メール、予約参照番号で検索"
+  "app.screen.menu.Today "です。 "Today "です。
+  "app.screen.menu.UpcomingAppointments": "予定されているアポイントメント"。
+  "app.screen.menu.minutesWith": "ミニッツ・ウィズ "です。
+  "app.screen.menu.noApps "です。 "None found "と表示されます。
+  "app.screen.menu.noClients": "最近見つかったクライアントはありません"
+  "app.screen.menu.noEmail": "no email found "と表示されました。
+  "app.screen.menu.searchPlaceholder": "What are you looking for?"
+  "app.screen.notifications.Notifications "です。 "Notifications "です。
+  "app.screen.onlineBooking.Address": "アドレス"
+  "app.screen.onlineBooking.Cancel "です。 "Cancel "です。
+  "app.screen.onlineBooking.ChangePassword": "Change Password"(パスワードの変更)です。
+  "app.screen.onlineBooking.CompanyName": "Company Name"（会社名）です。
+  "app.screen.onlineBooking.Email": "Eメール "です。
+  "app.screen.onlineBooking.FirstName": "First Name"(ファーストネーム)。
+  "app.screen.onlineBooking.LastName": "Last Name"(ラストネーム)。
+  "app.screen.onlineBooking.Notes "です。 "Notes "です。
+  "app.screen.onlineBooking.OnlineBooking "です。 "Online Booking "です。
+  "app.screen.onlineBooking.Phone "です。 "Phone "です。
+  "app.screen.onlineBooking.Save": "Save "です。
+  "app.screen.onlineBooking.Title": "Title"(タイトル)です。
+  "app.screen.onlineBooking.VATNumber": "VAT Number",
+  "app.screen.onlineBooking.Website "です。 "Webサイト "です。
+  "app.screen.onlineBooking.basicInfo": "基本的な情報 "です。
+  "app.screen.onlineBooking.editBusiness": "ビジネス詳細の編集"
+  "app.screen.onlineBooking.editBusinessHeader": "Edit Business Details"（ビジネス詳細の編集）。
+  "app.screen.onlineBooking.editFail": "Could not edit resource" (リソースを編集できませんでした)
+  "app.screen.onlineBooking.editSucc": "Resource edited successfully "と表示されます。
+  "app.screen.onlineBooking.heading": "お客様には、無料の予約サイトで24時間365日オンライン予約をしてもらいましょう。 FacebookやInstagramのページにBookボタンを追加することで、より多くの顧客を獲得することができます」。
+  "app.screen.onlineBooking.link "です。 "Booking Website link "を参照してください。
+  "app.screen.onlineBooking.mobileSettings.Cancel": "Cancel "です。
+  "app.screen.onlineBooking.mobileSettings.NavbarName": "Navbar Name"(ナビバー・ネーム)です。
+  "app.screen.onlineBooking.mobileSettings.Save": "Save "です。
+  "app.screen.onlineBooking.mobileSettings.SiteDescription": "Site Description"（サイトの説明）。
+  "app.screen.onlineBooking.mobileSettings.SiteKeywords": "サイトキーワード"。
+  "app.screen.onlineBooking.mobileSettings.SiteName": "Site Name"（サイト名）。
+  "app.screen.onlineBooking.mobileSettings.activationPolicy": "New Customer Account Activation Policy"
+  "app.screen.onlineBooking.mobileSettings.bookingMsg": "オンライン予約メッセージ"
+  "app.screen.onlineBooking.mobileSettings.bookingMsgDesc": "メインのオンライン予約ページ内に表示される"
+  "app.screen.onlineBooking.mobileSettings.bookingMsgPlaceholder": "予約メッセージをここに書く"。
+  "app.screen.onlineBooking.mobileSettings.bookingOffset": "Booking time offset in hours "の略。
+  "app.screen.onlineBooking.mobileSettings.bookingOffsetDesc": "アポイントメントの予約に必要な最低時間前の予約"
+  "app.screen.onlineBooking.mobileSettings.bookingRes": "Booking resolution "のことです。
+  "app.screen.onlineBooking.mobileSettings.bookingResDesc": "利用可能なタイムスロットの間隔（分）"です。
+  "app.screen.onlineBooking.mobileSettings.depositPercent": "デポジットパーセンテージ（総支払額に対する割合）"です。
+  "app.screen.onlineBooking.mobileSettings.depositPercentDesc": "予約を許可するための保証金として支払われる支払総額の割合"
+  "app.screen.onlineBooking.mobileSettings.email": "お問い合わせフォーム-メールアドレス"。
+  "app.screen.onlineBooking.mobileSettings.emailSubject": "お問い合わせフォーム-メールの件名のプレフィックス"。
+  "app.screen.onlineBooking.mobileSettings.enablePay": "Enable Pay at salon/clinic payment method"（サロン/クリニックでの支払いを有効にする）。
+  "app.screen.onlineBooking.mobileSettings.enablePaypal1": "PayPalを有効にする（クレジットカードおよびPayPalアカウントによる支払い）"を選択します。
+  "app.screen.onlineBooking.mobileSettings.enablePaypal2": "PayPalのクレジットカード決済を有効にする "というものです。
+  "app.screen.onlineBooking.mobileSettings.fullPaymentsCard": "クレジットカードでの全額支払いを可能にする"。
+  "app.screen.onlineBooking.mobileSettings.fullPaymentsPaypal": "PayPalアカウントでのフルペイメントを有効にする "というものです。
+  "app.screen.onlineBooking.mobileSettings.header": "Online / Mobile Settings "を参照してください。
+  "app.screen.onlineBooking.mobileSettings.maxDeposit": "最大入金額（0＝無効）"となっています。
+  "app.screen.onlineBooking.mobileSettings.minDeposit": "最低入金額（0＝無効）"となっています。
+  "app.screen.onlineBooking.mobileSettings.paypalCurrency": "PayPalの通貨コード（3文字）"。
+  "app.screen.onlineBooking.mobileSettings.paypalID": "PayPal Client ID "です。
+  "app.screen.onlineBooking.mobileSettings.paypalSecret": "PayPal Client Secret",
+  "app.screen.onlineBooking.mobileSettings.phone": "フッター "です。 お電話でのお問い合わせ先」です。
+  "app.screen.onlineBooking.mobileSettings.policy1": "Do not required activation "となっています。
+  "app.screen.onlineBooking.mobileSettings.policy2 "を参照してください。 "Require SMS Activation Code "と表示されます。
+  "app.screen.onlineBooking.mobileSettings.policy3 "を参照してください。 "Require Email Confirmation"（電子メールによる確認を要求する）。
+  "app.screen.onlineBooking.mobileSettings.prefix": "Subject prefix "のことです。
+  "app.screen.onlineBooking.onlineSettings "を参照してください。 "Online / Mobile Settings "を参照してください。
+  "app.screen.onlineBooking.popupDescription": "Share the link: "と表示されます。
+  "app.screen.onlineBooking.popupTitle": "Booking Website Link "です。
+  "app.screen.onlineBooking.shareLink": "SHARE LINK "です。
+  "app.screen.paywallScreen.dismiss": "Dismiss "となっています。
+  "app.screen.paywallScreen.header": "プレミアムプランが必要"
+  "app.screen.paywallScreen.seePlans": "See plans "という言葉があります。
+  "app.screen.paywallScreen.upgrade": "プランをアップグレードしてアクセスしてください "とのことです。
+  "app.screen.public.analytics.analytics "です。 "Analytics "です。
+  "app.screen.public.analytics.analyticsNote"。 "毎日の売上を比較したり、分析チャートを見たりして、ビジネスのパフォーマンスを分析する"
+  "app.screen.public.analytics.dailySales.category": "Category "を参照してください。
+  "app.screen.public.analytics.dailySales.cours"。 "Courses "です。
+  "app.screen.public.analytics.dailySales.dailySalesSummary": "Daily Sales Summary "の略。
+  "app.screen.public.analytics.dailySales.headerTitle": "Daily Sales "です。
+  "app.screen.public.analytics.dailySales.professionalProducts": "プロフェッショナル・プロダクツ "です。
+  "app.screen.public.analytics.dailySales.retailProducts": "Retail Products "の略。
+  "app.screen.public.analytics.dailySales.services "です。 "サービス "です。
+  "app.screen.public.analytics.dailySales.totalExclTax": "Total exclated tax",
+  "app.screen.public.analytics.dailySales.totalInclTax": "Total incl."
+  "app.screen.public.analytics.headerTitle": "Analytics "です。
+  "app.screen.public.analytics.salesCharts.appointments"。 "Appointments"(アポイントメント)です。
+  "app.screen.public.analytics.salesCharts.appointmentsvalue": "アポイントメントの値"
+  "app.screen.public.analytics.salesCharts.headerTitle": "Sales Charts "です。
+  "app.screen.public.analytics.salesCharts.past10Years": "Past 10 Years "を参照してください。
+  "app.screen.public.analytics.salesCharts.pastMonth": "Past Month"
+  "app.screen.public.analytics.salesCharts.pastWeek": "Past Week "のことです。
+  "app.screen.public.forgotPswd.enterPhoneNumber": "Enter Mobile Number"
+  "app.screen.public.forgotPswd.forgotPassword "です。 "forgot password"（パスワードを忘れた）。
+  "app.screen.public.forgotPswd.forgotPasswordNote "です。 "登録したメールにパスワード回復のためのリンクを送る "というものです。
+  "app.screen.public.forgotPswd.send "です。 "Send "です。
+  "app.screen.public.logIn.email": "Eメール "です。
+  "app.screen.public.logIn.forgot "です。 "Forgot password?"
+  "app.screen.public.logIn.header "です。 "Log In"（ログイン）です。
+  "app.screen.public.logIn.login "です。 "Login "です。
+  "app.screen.public.logIn.password "です。 "パスワード "です。
+  "app.screen.public.logIn.subtitle": "The one app for your medical needs "という言葉があります。
+  "app.screen.public.logIn.title": "clinsoftware "です。
+  "app.screen.public.logIn.toast "です。 "メールとパスワードの組み合わせに一致するものが見つかりませんでした。
+  "app.screen.public.register.aboutUs.heading "です。 "クリニックソフトをどのようにお知りになりましたか？"
+  "app.screen.public.register.aboutUs.next "です。 "次のステップ "である。
+  "app.screen.public.register.alreadyHave "です。 "すでにプロのアカウントをお持ちの方"
+  "app.screen.public.register.businessName": "ビジネス・ネーム "です。
+  "app.screen.public.register.checkmark.heading "です。 "Your business is set up!"と言われています。
+  "app.screen.public.register.country "です。 "Country "です。
+  "app.screen.public.register.currency "です。 "Currency"（通貨）です。
+  "app.screen.public.register.edit "です。 "Edit"（編集）です。
+  "app.screen.public.register.email "です。 "Eメール "です。
+  "app.screen.public.register.firstName": "ファーストネーム"
+  "app.screen.public.register.heading "です。 "Create your free partner account "をクリックしてください。
+  "app.screen.public.register.language" です。 "Language"（言語）です。
+  "app.screen.public.register.laoding "です。 "Loading... "という言葉があります。
+  "app.screen.public.register.lastName": "ラストネーム "です。
+  "app.screen.public.register.location "です。 "位置情報の設定 "です。
+  "app.screen.public.register.location.add "です。 "+ Add "です。
+  "app.screen.public.register.location.address "です。 "アドレス"
+  "app.screen.public.register.location.apt "です。 "Apt. / Suite」となっています。
+  "app.screen.public.register.location.billing "です。 "Billing details for clients invoice"（クライアントの請求書の詳細）。
+  "app.screen.public.register.location.billingDesc": "これらの詳細は、請求書テンプレートの設定で設定した情報と同様に、このロケーションのクライアントの請求書に表示されます。"
+  "app.screen.public.register.location.businessLocation": "Where is your business located?"
+  "app.screen.public.register.location.city "です。 "City",
+  "app.screen.public.register.location.company "です。 "会社名 "です。
+  "app.screen.public.register.location.country": "Country "です。
+  "app.screen.public.register.location.direction "です。 "Directions "です。
+  "app.screen.public.register.location.district "です。 "District "です。
+  "app.screen.public.register.location.edit "です。 "Edit"（編集）です。
+  "app.screen.public.register.location.editBilling.address "です。 "アドレス"
+  "app.screen.public.register.location.editBilling.apt "です。 "Apt. / Suite」となっています。
+  "app.screen.public.register.location.editBilling.city "です。 "City",
+  "app.screen.public.register.location.editBilling.company "です。 "会社名 "です。
+  "app.screen.public.register.location.editBilling.companyName": "My Company "です。
+  "app.screen.public.register.location.editBilling.country": "Country "です。
+  "app.screen.public.register.location.editBilling.district "です。 "District "です。
+  "app.screen.public.register.location.editBilling.heading": "Edit billing details" (請求内容の編集)
+  "app.screen.public.register.location.editBilling.notes "です。 "Notes "です。
+  "app.screen.public.register.location.editBilling.notesDesc": "VAT番号またはその他の情報 "です。
+  "app.screen.public.register.location.editBilling.postcode "です。 "Postcode"（ポストコード）です。
+  "app.screen.public.register.location.editBilling.save "です。 "Save "です。
+  "app.screen.public.register.location.editBilling.state "です。 "State "の略です。
+  "app.screen.public.register.location.editBilling.virtual "です。 "ビジネスアドレスを持っていない（モバイル・バーチャルサービス）"とのことです。
+  "app.screen.public.register.location.editBusiness.address": "アドレス"
+  "app.screen.public.register.location.editBusiness.apt "です。 "Apt. / Suite」となっています。
+  "app.screen.public.register.location.editBusiness.city "です。 "City",
+  "app.screen.public.register.location.editBusiness.country": "Country "です。
+  "app.screen.public.register.location.editBusiness.direction "です。 "Directions "です。
+  "app.screen.public.register.location.editBusiness.directionDesc": "Add details to help clients find your location "と書かれています。
+  "app.screen.public.register.location.editBusiness.district": "District "です。
+  "app.screen.public.register.location.editBusiness.heading "です。 "Edit business location"（ビジネスロケーションの編集）です。
+  "app.screen.public.register.location.editBusiness.postcode "です。 "Postcode"（ポストコード）です。
+  "app.screen.public.register.location.editBusiness.save "です。 "Save "です。
+  "app.screen.public.register.location.editBusiness.state "です。 "State "の略です。
+  "app.screen.public.register.location.heading "です。 "Set your location "を選択してください。
+  "app.screen.public.register.location.next "です。 "次のステップ "である。
+  "app.screen.public.register.location.notes "です。 "Notes "です。
+  "app.screen.public.register.location.postcode "です。 "Postcode"（ポストコード）です。
+  "app.screen.public.register.location.region "です。 "Region"（地域）です。
+  "app.screen.public.register.location.subHeading": "お客様が簡単に見つけられるように、あなたのビジネスの場所を追加してください"。
+  "app.screen.public.register.location.virtual "です。 "ビジネスアドレスを持っていない（モバイル・バーチャルサービス）"とのことです。
+  "app.screen.public.register.mainType.heading "です。 "メインのビジネスタイプを選択してください "とあります。
+  "app.screen.public.register.mainType.next": "次のステップ "である。
+  "app.screen.public.register.mainType.toast "です。 "Please choose a type "と表示されます。
+  "app.screen.public.register.moreTypes.heading "です。 "より多くのビジネスタイプを選ぶ"
+  "app.screen.public.register.moreTypes.next "です。 "次のステップ "である。
+  "app.screen.public.register.moreTypes.subHeading": "あなたのビジネスが他のタイプで説明できる場合は、以下から選択してください。"
+  "app.screen.public.register.password "です。 "パスワード "です。
+  "app.screen.public.register.phone "です。 "電話番号 "です。
+  "app.screen.public.register.signin "です。 "Sign in now "と表示されます。
+  "app.screen.public.register.signup "です。 "Sign up"
+  "app.screen.public.register.software.heading "です。 "現在使用しているソフトウェアは何ですか？"
+  "app.screen.public.register.software.next": "次のステップ "である。
+  "app.screen.public.register.software.subHeading": "乗り換えを検討されているお客様には、新しいクリニックソフトのアカウントにデータをインポートするお手伝いをいたします。"
+  "app.screen.public.register.subtitle"。 "The one app for your medical needs "という言葉があります。
+  "app.screen.public.register.support "です。 "サポートセンター "です。
+  "app.screen.public.register.teamSize.heading": "あなたのチームサイズは？"
+  "app.screen.public.register.teamSize.next": "次のステップ "である。
+  "app.screen.public.register.teamSize.subHeading": "現在のチームサイズを選択してください。"
+  "app.screen.public.register.teamSize.toast "です。 "Please choose a team size "と表示されます。
+  "app.screen.public.register.terms "です。 "I agree to the privacy policy and terms of service "と表示されます。
+  "app.screen.public.register.timezone": "Timezone"（タイムゾーン）です。
+  "app.screen.public.register.title": "clinsoftware "です。
+  "app.screen.public.register.toastError": "Unable to create your account "と表示されます。 Please try again!" と表示されます。
+  "app.screen.public.register.toastSuccess": "Welcome!"という言葉があります。
+  "app.screen.public.register.welcomeMessages.done.continue "です。 "Go to Calendar"（カレンダーに行く）。
+  "app.screen.public.register.welcomeMessages.done.heading "です。 "You're All Set!"という言葉があります。
+  "app.screen.public.register.welcomeMessages.done.subHeading": "カレンダーを開くと、すでに2つのデモクライアントが予約されています。"
+  "app.screen.public.register.welcomeMessages.openingHours.continue": "Continue "ですね。
+  "app.screen.public.register.welcomeMessages.openingHours.heading": "Opening Hours"（営業時間）です。
+  "app.screen.public.register.welcomeMessages.openingHours.subHeading": "最初は月～土、9時～17時のスケジュールを設定しました。"
+  "app.screen.public.register.welcomeMessages.service.continue "です。 "Continue "ですね。
+  "app.screen.public.register.welcomeMessages.service.heading": "サービスリスト "です。
+  "app.screen.public.register.welcomeMessages.service.subHeading": "これから始めるために、お客様のビジネスタイプに応じて、いくつかのデモサービスをサービスリストに追加しました。 ",
+  "app.screen.public.register.welcomeMessages.staff.continue "です。 "Continue "ですね。
+  "app.screen.public.register.welcomeMessages.staff.heading "です。 "Staff Members "です。
+  "app.screen.public.register.welcomeMessages.staff.subHeading": "カレンダーにデモスタッフのWendyが追加されているのがわかります。"
+  "app.screen.public.register.welcomeMessages.welcome.continue "です。 "Continue "ですね。
+  "app.screen.public.register.welcomeMessages.welcome.heading": "Welcome to Clinic Software "と書かれています。
+  "app.screen.public.register.welcomeMessages.welcome.subHeading": "In the three quick steps your free account will be up and running",
+  "app.screen.public.signOTP.enterOTP "です。 "Enter OTP Code "と表示されます。
+  "app.screen.public.signOTP.sendOTP "です。 "We have send your OTP to your mobile number "と表示されます。
+  "app.screen.public.signOTP.verify "です。 "Verify "です。
+  "app.screen.public.signOTP.verifyMobile": "Verify Your Mobile Number"（携帯電話番号の確認）。
+  "app.screen.public.start.accessDesc": "ネットワークが届かない場所でもCRMデータにアクセス"
+  "app.screen.public.start.accessTitle": "Anytime-Anywhere Access"（いつでもどこでもアクセス）。
+  "app.screen.public.start.coordinateDesc "です。 "移動中にチームと調整して取引を成立させる"。
+  "app.screen.public.start.coordinateTitle": "Work on the move "という言葉があります。
+  "app.screen.public.start.mapsDesc": "連絡先 "の正確な位置情報を得ることができます。 道順を探すのに時間がかからない」。
+  "app.screen.public.start.mapsTitle": "マップで連絡先を探す"。
+  "app.screen.public.start.signIn "です。 "Sign In"（サインイン）です。
+  "app.screen.public.start.signUp "です。 "Sign Up"（サインアップ）です。
+  "app.screen.quotes.add "です。 "Add Quote" (見積もりの追加)
+  "app.screen.quotes.by "です。 "By: "となっています。
+  "app.screen.quotes.client "です。 "Client: "となっています。
+  "app.screen.quotes.date "を参照してください。 "Date: "となっています。
+  "app.screen.quotes.header "です。 "Quotes "を使用しています。
+  "app.screen.quotes.quote "です。 "Quote:"(引用)です。
+  "app.screen.reports.AskMeLater "です。 "Ask Me Later "です。
+  "app.screen.reports.Cancel "です。 "Cancel "です。
+  "app.screen.reports.CustomDate": "カスタム開始日"。
+  "app.screen.reports.GenerateReport "です。 "Generate Report"(レポートの作成)です。
+  "app.screen.reports.Last "です。 "ラスト "ですね。
+  "app.screen.reports.ReadStorage": "Read Storage "です。
+  "app.screen.reports.Reports "を参照してください。 "Reports "を参照してください。
+  "app.screen.reports.Search "です。 "電話、メール、名前で検索"。
+  "app.screen.reports.SelectClient": "Select Client "を選択します。
+  "app.screen.reports.Today "です。 "Today "です。
+  "app.screen.reports.WriteStorage": "Write Storage "のことです。
+  "app.screen.reports.Yesterday"。 "Yesterday "です。
+  "app.screen.reports.apiCalls": "API Calls "です。
+  "app.screen.reports.businessSales": "Business Sales "です。
+  "app.screen.reports.clientServices": "Client Services Activities "の略。
+  "app.screen.reports.days "です。 "days "です。
+  "app.screen.reports.employeeSales": "Employee Product Sales "です。
+  "app.screen.reports.export": "データをXLSXにエクスポート"。
+  "app.screen.reports.findUs "です。 "How to Find Us "を参照してください。
+  "app.screen.reports.month "です。 "month "です。
+  "app.screen.reports.months "です。 "months "となっています。
+  "app.screen.reports.readPerm": "Permission to read storage. "と表示されます。
+  "app.screen.reports.reportsDesc": "製品、スタッフ、チャネルなどの売上を比較することで、ビジネスのパフォーマンスを分析することができます。
+  "app.screen.reports.toastDate": "Selected date is after today. 別の日付を選択してください」と表示されます。
+  "app.screen.reports.toastEmpty": "Report is empty! 他の設定を選択してください」と表示されました。
+  "app.screen.reports.toastNotFound": "レポートのカテゴリーが見つかりません。"
+  "app.screen.reports.toastSaved": "Report saved!"
+  "app.screen.reports.toastView "です。 "タップしてレポートを見る"。
+  "app.screen.reports.week "です。 "week "です。
+  "app.screen.reports.writePerm "です。 "Permission to write storage. "と書いてあります。
+  "app.screen.reports.year": "year",
+  "app.screen.reports.years": "years "となっています。
+  "app.screen.selectLocations.CLINICSOFTWARE"。 "clinsoftware "です。
+  "app.screen.selectLocations.INSERT "です。 "INSERT "です。
+  "app.screen.selectLocations.INSERTPIN "です。 "INSERT PIN "です。
+  "app.screen.selectLocations.SelectLocation "です。 "Select Location "を選択します。
+  "app.screen.selectLocations.SelectStaff "です。 "セレクト・スタッフ・メンバー"。
+  "app.screen.selectLocations.description": "The one app for your medical needs "という言葉があります。
+  "app.screen.setup.Account.CardProcessing.buyVouchers": "Clinic Software Proを有効にすることで、クライアントにClinic Softwareのマーケットプレイスからオンラインでクーポンを購入させたり、直接予約リンクを経由させたりすることができます。"
+  "app.screen.setup.Account.CardProcessing.contactSupport": "コンタクトサポート"。
+  "app.screen.setup.Account.CardProcessing.incraseSales "です。 "クリニックソフトプラス "でクーポン券のネット販売で売上アップ
+  "app.screen.setup.Account.CardProcessing.learnMore": "Learn More "をクリックしてください。
+  "app.screen.setup.Account.CardProcessing.yourVoucher": "あなたの伝票は｜",
+  "app.screen.setup.Account.SetupBillingActivity.buyVouchers": "Clinic Software Proを有効にすることで、クライアントにClinic Softwareのマーケットプレイスからオンラインでクーポンを購入させたり、直接予約リンクを経由させたりすることができます。"
+  "app.screen.setup.Account.SetupBillingActivity.incraseSales": "クリニックソフトプラス "でクーポン券のネット販売で売上アップ
+  "app.screen.setup.Account.SetupBillingActivity.learnMore": "Learn More "をクリックしてください。
+  "app.screen.setup.Account.SetupBillingActivity.sontactSupport": "コンタクトサポート"。
+  "app.screen.setup.Account.SetupBillingActivity.yourVoucher": "あなたの伝票は｜",
+  "app.screen.setup.Account.SetupBillingDetails.buyVouchers": "Clinic Software Proを有効にすることで、クライアントにClinic Softwareのマーケットプレイスからオンラインでクーポンを購入させたり、直接予約リンクを経由させたりすることができます。"
+  "app.screen.setup.Account.SetupBillingDetails.contactSupport": "コンタクトサポート"。
+  "app.screen.setup.Account.SetupBillingDetails.incraseSales": "クリニックソフトプラス "でクーポン券のネット販売で売上アップ
+  "app.screen.setup.Account.SetupBillingDetails.learnMore": "Learn More "をクリックしてください。
+  "app.screen.setup.Account.SetupBillingDetails.yourVoucher": "あなたの伝票は｜",
+  "app.screen.setup.Account.SetupClientMessages.buyVouchers": "Clinic Software Proを有効にすることで、クライアントにClinic Softwareのマーケットプレイスからオンラインでクーポンを購入させたり、直接予約リンクを経由させたりすることができます。"
+  "app.screen.setup.Account.SetupClientMessages.contactSupport": "コンタクトサポート"。
+  "app.screen.setup.Account.SetupClientMessages.incraseSales": "クリニックソフトプラス "でクーポン券のネット販売で売上アップ
+  "app.screen.setup.Account.SetupClientMessages.learnMore": "Learn More "をクリックしてください。
+  "app.screen.setup.Account.SetupClientMessages.yourVoucher": "あなたの伝票は｜",
+  "app.screen.setup.Account.SetupMarketing.appReminderEmailInterval": "Days Before Appointment\"フィールドで指定された間隔で、クライアントにアポイントメントリマインダーをメールで送信します。
+  "app.screen.setup.Account.SetupMarketing.appointmentMoved": "予定が移動したときに、すでにリマインダーが送信されていても、下記の条件で再度リマインダーを送信する。"
+  "app.screen.setup.Account.SetupMarketing.bdSubject": "Happy Birthday [NAME]!"
+  "app.screen.setup.Account.SetupMarketing.bookingMess "です。 "Hey {{client_name}}, I\'ve booked you in {{staff_nickname}} at {{location_name}} on {{date} at {{time}}.",
+  "app.screen.setup.Account.SetupMarketing.cancel "となっています。 "Cancel "です。
+  "app.screen.setup.Account.SetupMarketing.clientAccBalanceNofTpl "を参照してください。 "Client account balance WITHDRAWAL notification message template (SMS and Email):",
+  "app.screen.setup.Account.SetupMarketing.clientAccBalanceRefNofSubTpl "を参照してください。 "Client account balance REFUND notification subject template: "とあります。
+  "app.screen.setup.Account.SetupMarketing.clientAccBalanceRefNofTplSMS"。 "クライアントアカウントの残高REFUND通知メッセージテンプレート（SMSとEmail）："
+  "app.screen.setup.Account.SetupMarketing.clientAccBalanceRefundSms "を参照してください。 "Client account balance REFUND SMS notification "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.clientAccBalanceSmsNof": "Client account balance WITHDRAWAL SMS notification"。
+  "app.screen.setup.Account.SetupMarketing.clientAccBalanceSubTpl "を参照してください。 "Client account balance WITHDRAWAL notification subject template: "です。
+  "app.screen.setup.Account.SetupMarketing.clientAppRemEmailHeader": "Client Appointment Reminder Email Header - From Name:",
+  "app.screen.setup.Account.SetupMarketing.clientBBNofStaffEn": "Client Birthday - Staff Notifications Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.clientBalanceNotify": "Client account balance REFUND notification subject template: "とあります。
+  "app.screen.setup.Account.SetupMarketing.clientBdDayBefore": "Client Birthday - Days Before Staff Notification" (クライアントの誕生日 - スタッフ通知の前の日)
+  "app.screen.setup.Account.SetupMarketing.clientBdDayNof": "クライアントの誕生日-通知までの日数"
+  "app.screen.setup.Account.SetupMarketing.clientBdNofEmailHead": "Client Birthday Notification Email Header - From Email",
+  "app.screen.setup.Account.SetupMarketing.clientBdNofEmailHeadName": "Client Birthday Notification Email Header - From Name",
+  "app.screen.setup.Account.SetupMarketing.clientBdNofEmailSub": "クライアントの誕生日通知メールの件名"
+  "app.screen.setup.Account.SetupMarketing.clientBdNofMess": "Client Birthday Notification Message (SMS and Email):",
+  "app.screen.setup.Account.SetupMarketing.clientBdStaffNofEmail": "クライアントの誕生日-スタッフの通知メール"
+  "app.screen.setup.Account.SetupMarketing.clientEmailAppFeed": "Client Email Appointment Feedback Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.clientEmailAppFeedTime": "Client Email Appointment Feedback Time"。
+  "app.screen.setup.Account.SetupMarketing.clientEmailAppRemDay": "Client Email Appointment Reminder - Days Before Notification" (クライアントメールアポイントメントリマインダー)です。
+  "app.screen.setup.Account.SetupMarketing.clientEmailAppRemMes": "Client Email Appointment Reminder Message:"。
+  "app.screen.setup.Account.SetupMarketing.clientEmailAppRemTime": "Client Email Appointment Reminder Time "です。
+  "app.screen.setup.Account.SetupMarketing.clientEmailBdNof": "Client Email Birthday Notification Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.clientEmailBdNofTime": "Client Email Birthday Notification Time"。
+  "app.screen.setup.Account.SetupMarketing.clientEmailNotify": "Client account balance WITHDRAWAL Email notification" (クライアントアカウントバランスの引き出し)
+  "app.screen.setup.Account.SetupMarketing.clientNotifyTpl": "Client account balance WITHDRAWAL notification message template (SMS and Email):",
+  "app.screen.setup.Account.SetupMarketing.clientNotifyTplSubject": "Client account balance WITHDRAWAL notification subject template: "です。
+  "app.screen.setup.Account.SetupMarketing.clientRefundEmail": "Client account balance REFUND Email notification"。
+  "app.screen.setup.Account.SetupMarketing.clientRefundTplMessage": "クライアントアカウントの残高REFUND通知メッセージテンプレート（SMSとEmail）："
+  "app.screen.setup.Account.SetupMarketing.clientSMSAppFeedEn": "Client SMS Appointment Feedback Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.clientSMSAppFeedMess": "Client SMS Appointment Feedback Message "のことです。
+  "app.screen.setup.Account.SetupMarketing.clientSMSAppFeedTime": "Client SMS Appointment Feedback Time"。
+  "app.screen.setup.Account.SetupMarketing.clientSMSAppNoShowEn": "Client SMS Appointment No-show Notification Enabled" (クライアントSMSアポイントメントノーショー通知を有効にする)
+  "app.screen.setup.Account.SetupMarketing.clientSMSAppNoShowNofDayAfterApp "を参照してください。 " クライアントSMSアポなし通知-アポ後数日 "
+  "app.screen.setup.Account.SetupMarketing.clientSMSAppNoShowNofHAfterApp "を参照してください。 "クライアントSMSアポイントメントノーショー通知-アポイントメント後数時間"
+  "app.screen.setup.Account.SetupMarketing.clientSMSAppNoShowNofMess": "Client SMS Appointment No-Show Notification - Message:",
+  "app.screen.setup.Account.SetupMarketing.clientSMSAppNoShowNofTime": "Client SMS Appointment No-show Notification Time",
+  "app.screen.setup.Account.SetupMarketing.clientSMSAppRemDayBeforeNof": "Client SMS Appointment Reminder - Days Before Notification" (クライアントSMSアポイントメントリマインダー)
+  "app.screen.setup.Account.SetupMarketing.clientSMSAppRemEn": "Client SMS Appointment Reminder Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.clientSMSAppRemMess": "Client SMS Appointment Reminder Message:"。
+  "app.screen.setup.Account.SetupMarketing.clientSMSAppRemTime": "Client SMS Appointment Reminder Time "です。
+  "app.screen.setup.Account.SetupMarketing.clientSMSBdNofEn "を使用しています。 "Client SMS Birthday Notification Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.clientSMSOnlineEn": "Client SMS Online Booking Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.clientSMSOnlineMess": "Client SMS Online Booking Message "です。
+  "app.screen.setup.Account.SetupMarketing.clientSMsBDNofTime": "クライアントのSMS誕生日通知時間 "です。
+  "app.screen.setup.Account.SetupMarketing.clietBdStaffNof": "クライアントの誕生日-スタッフの通知時間"。
+  "app.screen.setup.Account.SetupMarketing.cronEn": "Xero CRON Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.cronTime": "Xero CRON Time "です。
+  "app.screen.setup.Account.SetupMarketing.dailySMSRecipts": "Daily SMS Receipts Summary Time",
+  "app.screen.setup.Account.SetupMarketing.dailySMSReciptsSummary": "Daily SMS Receipts Summary Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.daybookCancelMsg": "Your appointment from {{date}} {{time}}。 with {{staff_nickname}}。 {{location_name}}はキャンセルされました」とのことです。
+  "app.screen.setup.Account.SetupMarketing.daybookClientEmailNofAppCancelled": "DayBookクライアントのメール通知。 Appointment Cancelled」と表示されます。
+  "app.screen.setup.Account.SetupMarketing.daybookClientEmailNofAppRescheduled": "DayBookクライアントのメール通知。 Appointment Rescheduled」。
+  "app.screen.setup.Account.SetupMarketing.daybookClientEmailNofNewApp": "DayBookクライアントのメール通知。 新しいアポイントメント」。
+  "app.screen.setup.Account.SetupMarketing.daybookClientSMSNof": "DayBook Client SMS Notification "です。 新しいアポイントメント」。
+  "app.screen.setup.Account.SetupMarketing.daybookClientSMSNofAppCanceled": "DayBook Client SMS Notification "です。 Appointment Cancelled」と表示されます。
+  "app.screen.setup.Account.SetupMarketing.daybookClientSMSNofAppMess "を参照してください。 "DayBook Client SMS Notification "です。 Appointment Rescheduled Message」です。
+  "app.screen.setup.Account.SetupMarketing.daybookClientSMSNofAppRes "を参照してください。 "DayBook Client SMS Notification "です。 Appointment Rescheduled」。
+  "app.screen.setup.Account.SetupMarketing.daybookClientSMSNofCanceled": "DayBook Client SMS Notification "です。 Appointment Cancelled Message」です。
+  "app.screen.setup.Account.SetupMarketing.daybookClientSMSNofNewApp "を参照してください。 "DayBook Client SMS Notification "です。 新しいアポイントメントメッセージ」。
+  "app.screen.setup.Account.SetupMarketing.daybookNewMsg": "[DEMO] Hi {{client_name}}. あなたの予約は{{date}}です。 {{time}}。 with {{staff_nickname}}。 {{location_name}}です。 予約を確定する場合はYES、キャンセルする場合はNOと返信してください」とのこと。
+  "app.screen.setup.Account.SetupMarketing.daybookResMsg": " {{from_date}}からのご予約について from_time}}は{{to_date}}にリスケジュールされました。 {{to_time}}です。 with {{to_staff_nickname}}。 {{to_location_name}}.",
+  "app.screen.setup.Account.SetupMarketing.daybookStaffEmailNof": " DayBookスタッフのメール通知。 新しいアポイントメント」。
+  "app.screen.setup.Account.SetupMarketing.daybookStaffEmailNofApp": " DayBookスタッフのメール通知。 Appointment Treatments List Changed」。
+  "app.screen.setup.Account.SetupMarketing.daybookStaffEmailNofAppCanceled": " DayBookスタッフのメール通知。 Appointment Cancelled」と表示されます。
+  "app.screen.setup.Account.SetupMarketing.daybookStaffEmailNofAppDuration": " DayBookスタッフのメール通知。 Appointment Duration Changed" (予約期間変更)
+  "app.screen.setup.Account.SetupMarketing.daybookStaffEmailNofAppRescheduled": " DayBookスタッフのメール通知。 アポイントメントが再設定されました」。
+  "app.screen.setup.Account.SetupMarketing.daybookStaffEmailNofClientArrived": " DayBookスタッフのメール通知。 Client Arrived」です。
+  "app.screen.setup.Account.SetupMarketing.emailAppRemainder": "Client Email Appointment Reminder Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.emailStaffAppAdditionalEmail": "メールスタッフの予約-追加メールアドレス"
+  "app.screen.setup.Account.SetupMarketing.emailStaffAppNextDay": "翌日のスタッフのアポイントメントをメールで送信することが可能になりました"。
+  "app.screen.setup.Account.SetupMarketing.emailStaffAppTime": "翌日のスタッフのアポイントメントをメールで送信-時間"。
+  "app.screen.setup.Account.SetupMarketing.emailStaffToday": "E-mail staff today's appointments enabled"
+  "app.screen.setup.Account.SetupMarketing.emialstaffTodayApp "をご覧ください。 "Email staff today's appointments - Time" (英語)
+  "app.screen.setup.Account.SetupMarketing.feedbackMess "です。 "今日は{{location_name}}でお会いできて嬉しかったです。 もしお時間があれば、このリンクをクリックして、私たちがどうだったかを教えてください。 {{feedback_url}}。 ご意見をお聞かせください！」とのことでした。
+  "app.screen.setup.Account.SetupMarketing.goCardlessFailedPay "を参照してください。 "GoCardless Failed Payments Retry CRON Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.goCardlessFailedPayCronTime "を参照してください。 "GoCardless Failed Payments Retry CRON Time "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.marketingAutoCronEn "を使用しています。 "Marketing Automations CRON Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.marketingEmail": "Marketing - Email",
+  "app.screen.setup.Account.SetupMarketing.marketingEmailMonthNofCRON": "Marketing Email Monthly Treatments Notification - Global CRON Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.marketingEmailMonthNofCronProducts": "Marketing Email Monthly Products Notification - Global CRON Enabled",
+  "app.screen.setup.Account.SetupMarketing.marketingEmailMonthNofTime": " マーケティングメール 毎月の治療のお知らせ時間 "
+  "app.screen.setup.Account.SetupMarketing.marketingEmailMonthProductsNofTime": "Marketing Email Monthly Products Notification Time",
+  "app.screen.setup.Account.SetupMarketing.marketingSMS "です。 "Marketing - SMS "です。
+  "app.screen.setup.Account.SetupMarketing.marketingSMSMonthProdNofTime": "Marketing SMS Monthly Products Notification - Global CRON Enabled" (英語)
+  "app.screen.setup.Account.SetupMarketing.marketingSMSMonthProdNofTimee": "Marketing SMS Monthly Products Notification Time"。
+  "app.screen.setup.Account.SetupMarketing.marketingSMSMonthTreat"。 "Marketing SMS Monthly Treatments Notification - Global CRON Enabled "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.marketingSMSMonthTreatNofTime": "Marketing SMS Monthly Treatments Notification Time",
+  "app.screen.setup.Account.SetupMarketing.nofMess "です。 "Hi [NAME]. あなたの予約は[APPOINTMENT]にあります。 EMPLOYEE]と。 SALON】」となっています。
+  "app.screen.setup.Account.SetupMarketing.nofRefMess "です。  Available credit: £ {{balance_value}}. ありがとうございます」。
+  "app.screen.setup.Account.SetupMarketing.nofRefSubject": 
+  "app.screen.setup.Account.SetupMarketing.nofSubject": "Hi [NAME]. あなたの予約は[APPOINTMENT]にあります。 EMPLOYEE]と。 SALON】」となっています。
+  "app.screen.setup.Account.SetupMarketing.reciptsSummaryPhoneNum": "レシートまとめ電話番号 "です。
+  "app.screen.setup.Account.SetupMarketing.refundageMessage":  Available credit: £ {{balance_value}}. ありがとうございます」。
+  "app.screen.setup.Account.SetupMarketing.refundSubject": 
+  "app.screen.setup.Account.SetupMarketing.reminderEmail": "Hi [NAME]. あなたの予約は[APPOINTMENT]にあります。 EMPLOYEE]と。 SALON】」となっています。
+  "app.screen.setup.Account.SetupMarketing.resetReminder": "移動時にリマインダーをリセット"。
+  "app.screen.setup.Account.SetupMarketing.save "です。 "Save "です。
+  "app.screen.setup.Account.SetupMarketing.sendAppFeed": "Send an appointment feedback request to Email at specified time below "とあります。
+  "app.screen.setup.Account.SetupMarketing.sendAppFeedReq": "以下の指定された時間にSMSでお客様にアポイントメント・フィードバック・リクエストを送信します。"
+  "app.screen.setup.Account.SetupMarketing.sendAppRemClien": "アポイントメントリマインダーを、「アポイントメントの前の日数」フィールドで指定された間隔で、クライアントにSMSで送信する。"
+  "app.screen.setup.Account.SetupMarketing.sendEmail": "口座残高から金額が引き落とされたときに、お客様にメールを送信する"
+  "app.screen.setup.Account.SetupMarketing.sendEmailRefund": "アカウントの残高に金額が返金されたときに、お客様にメールを送信する。"
+  "app.screen.setup.Account.SetupMarketing.sendNoShowNof": "「予約後の日数」欄で指定された間隔で、お客様に無断欠席通知をSMSで送信する。"
+  "app.screen.setup.Account.SetupMarketing.sendSMSConfImmApp "を使用しています。 "オンラインで予約された後、すぐにSMSで確認を送る"
+  "app.screen.setup.Account.SetupMarketing.sendTextRe": "口座残高に金額が返金されたときに、お客様にテキストメッセージを送信する。"
+  "app.screen.setup.Account.SetupMarketing.sentTextSms": "口座残高から金額が引き落とされたときに、お客様にテキストメッセージを送信する。"
+  "app.screen.setup.Account.SetupMarketing.smsRemMess": "Hi [NAME]. あなたの予約は[APPOINTMENT]にあります。 EMPLOYEE]と。 SALON】」となっています。
+  "app.screen.setup.Account.SetupMarketing.taskReminderCronEn "を参照してください。 "Tasks Reminders CRON Enabled ",
+  "app.screen.setup.Account.SetupMarketing.weeklySMSReciptsSummary": "Weekly SMS Receipts Summary Enabled",
+  "app.screen.setup.Account.SetupMarketing.weeklySMSReciptsSummaryTime": "Weekly SMS Receipts Summary Time "と表示されます。
+  "app.screen.setup.Account.SetupMarketing.willOverNoShowNof": "Will override No-show Notification Time if configured. "とあります。
+  "app.screen.setup.Account.SetupMarketing.drawMessage": "Hi [NAME]. あなたの予約は[APPOINTMENT]にあります。 EMPLOYEE]と。 SALON】」となっています。
+  "app.screen.setup.Account.SetupMarketing.drawSubject": "Hi [NAME]. あなたの予約は[APPOINTMENT]にあります。 EMPLOYEE]と。 SALON】」となっています。
+  "app.screen.setup.Account.SetupResCategories.addResCat": "Add Resource Category" (リソースカテゴリーの追加)
+  "app.screen.setup.Account.SetupResCategories.cancel": "Cancel "です。
+  "app.screen.setup.Account.SetupResCategories.edit": "Edit"（編集）です。
+  "app.screen.setup.Account.SetupResCategories.editRestCat": "Edit Resource Category "の略です。
+  "app.screen.setup.Account.SetupResCategories.name": "Name"(名前)です。
+  "app.screen.setup.Account.SetupResCategories.notAddResCat": "Could not add resource category "と表示されます。
+  "app.screen.setup.Account.SetupResCategories.notEditResCat": "Could not edit resource category "と表示されます。
+  "app.screen.setup.Account.SetupResCategories.note"。 "Notes "です。
+  "app.screen.setup.Account.SetupResCategories.resCatAddSucces": "Resource Category added successfully "と表示されます。
+  "app.screen.setup.Account.SetupResCategories.resCatEditSucces": "Resource category updated successfully "と表示されます。
+  "app.screen.setup.Account.SetupResCategories.resurceCat": "Resource Categories"（リソースカテゴリー）。
+  "app.screen.setup.Account.SetupResCategories.save": "Save "です。
+  "app.screen.setup.Account.SetupResCategories.writeNote "を参照してください。 "Write notes here... "と表示されます。
+  "app.screen.setup.Account.SetupResources.abbreviation "を参照してください。 "Abbreviation"（略語）です。
+  "app.screen.setup.Account.SetupResources.addRes "です。 "Add Resource"(リソースの追加)。
+  "app.screen.setup.Account.SetupResources.cancel"。 "Cancel "です。
+  "app.screen.setup.Account.SetupResources.color": "カラー "です。
+  "app.screen.setup.Account.SetupResources.disOrder": "表示順 "です。
+  "app.screen.setup.Account.SetupResources.edit "です。 "Edit"（編集）です。
+  "app.screen.setup.Account.SetupResources.editRes": "Edit Resource "の略。
+  "app.screen.setup.Account.SetupResources.editResSucces": "Resource edited successfully "と表示されます。
+  "app.screen.setup.Account.SetupResources.location"。 "Location "という言葉があります。
+  "app.screen.setup.Account.SetupResources.name": "Name"(名前)です。
+  "app.screen.setup.Account.SetupResources.notAddRes": "Could not add resource "と表示されます。
+  "app.screen.setup.Account.SetupResources.notEditRes": "Could not edit resource" (リソースを編集できませんでした)
+  "app.screen.setup.Account.SetupResources.note"。 "Notes "です。
+  "app.screen.setup.Account.SetupResources.reqRes": "必須リソース（予約を完了するためにはリストに追加する必要があります）"
+  "app.screen.setup.Account.SetupResources.res "です。 "Resources "です。
+  "app.screen.setup.Account.SetupResources.resAddSucces": "Resource added successfully "と表示されます。
+  "app.screen.setup.Account.SetupResources.resName": "Resource name"（リソース名）です。
+  "app.screen.setup.Account.SetupResources.save": "Save "です。
+  "app.screen.setup.Account.SetupResources.writeNote": "Write notes here... "と表示されます。
+  "app.screen.setup.Account.SetupTopup.balance "です。 "Current Balance "の略。
+  "app.screen.setup.Account.SetupTopup.bundle "です。 "Bundles "です。
+  "app.screen.setup.Account.SetupTopup.cancel "となります。 "Cancel "です。
+  "app.screen.setup.Account.SetupTopup.cat"。 "Categories"（カテゴリー）です。
+  "app.screen.setup.Account.SetupTopup.credit "を参照してください。 "Credits "です。
+  "app.screen.setup.Account.SetupTopup.payment "になります。 "Payment Processor "です。
+  "app.screen.setup.Account.SetupTopup.purcheSmsBundle": "Purchase SMS Bundles"（SMSバンドルの購入）。
+  "app.screen.setup.Account.SetupTopup.purchase"。 "Purchase "です。
+  "app.screen.setup.Account.SetupTopup.selectBundle": "Select a bundle "と表示されます。
+  "app.screen.setup.Account.SetupTopup.smsCredit": "SMS Credit Bundles "です。
+  "app.screen.setup.Account.SetupTopup.topCredit": "Top-Up Credits"。
+  "app.screen.setup.Account.SetupWallet.": "Invalid offset!"
+  "app.screen.setup.Account.SetupWallet.Edit.BalanceAdjustment": "バランス調整 "です。
+  "app.screen.setup.Account.SetupWallet.Edit.balanceEditSucces "を参照してください。 "Balance successfully edited. "と表示されます。
+  "app.screen.setup.Account.SetupWallet.Edit.cancel "となります。 "Cancel "です。
+  "app.screen.setup.Account.SetupWallet.Edit.editClientAccBal": "Edit Client Account Balance"（クライアント・アカウント・バランスの編集）です。
+  "app.screen.setup.Account.SetupWallet.Edit.email"。 "Eメール "です。
+  "app.screen.setup.Account.SetupWallet.Edit.name": "Name"(名前)です。
+  "app.screen.setup.Account.SetupWallet.Edit.newValue": "New Value"（新しい価値）です。
+  "app.screen.setup.Account.SetupWallet.Edit.note "です。 "Notes "です。
+  "app.screen.setup.Account.SetupWallet.Edit.Phone "となります。 "Phone "です。
+  "app.screen.setup.Account.SetupWallet.Edit.save "となります。 "Save "です。
+  "app.screen.setup.Account.SetupWallet.List.Amount": "Amount: "となっています。
+  "app.screen.setup.Account.SetupWallet.List.after": "After "となっています。
+  "app.screen.setup.Account.SetupWallet.List.balance "です。 "Balance"（バランス）。
+  "app.screen.setup.Account.SetupWallet.List.before"。 "Before "となっています。
+  "app.screen.setup.Account.SetupWallet.List.deposit "です。 "Deposit "です。
+  "app.screen.setup.Account.SetupWallet.List.edit "です。 "Edit"（編集）です。
+  "app.screen.setup.Account.SetupWallet.List.from"。 "from "です。
+  "app.screen.setup.Account.SetupWallet.List.noBalance "です。 "入金も出金も見つかりませんでした。"
+  "app.screen.setup.Account.SetupWallet.List.other": "Other "となっています。
+  "app.screen.setup.Account.SetupWallet.List.with"。 "with "です。
+  "app.screen.setup.Account.SetupWallet.List.drawal "です。 "Withdrawal "です。
+  "app.screen.setup.Account.SetupWallet.search "です。 "電話、メール、名前で検索"。
+  "app.screen.setup.Account.SetupWallet.slectContact"。 "Select a Contact "をクリックします。
+  "app.screen.setup.AccountSettings": "Account Settings "です。
+  "app.screen.setup.AccountSetup "です。 "Account Setup"（アカウント設定）です。
+  "app.screen.setup.AppSettings "を参照してください。 "App Settings "です。
+  "app.screen.setup.BillingActivity "です。 "Billing Activity "です。
+  "app.screen.setup.BillingDetails "です。 "Billing Details" (請求書の詳細)
+  "app.screen.setup.CancelationReasons "を参照してください。 "Cancel Reason"（キャンセルの理由）です。
+  "app.screen.setup.CardProcessing "です。 "Card Processing "です。
+  "app.screen.setup.ClientMessages "です。 "クライアントメッセージ"。
+  "app.screen.setup.ClientNotifications": "Client Notifications Settings "のことです。
+  "app.screen.setup.ClientSettings": "Client Settings"（クライアント設定）です。
+  "app.screen.setup.CreatForm"。 "Create Meeting Form"
+  "app.screen.setup.DiscountTypes": "Discount Types"（割引タイプ）。
+  "app.screen.setup.InvoiceSquencing "を参照してください。 "Invoice Squencing "です。
+  "app.screen.setup.InvoiceTemplate "です。 "Invoice Template"（インボイステンプレート）。
+  "app.screen.setup.Language"。 "Language"（言語）です。
+  "app.screen.setup.Locations"。 "Locations "を参照してください。
+  "app.screen.setup.MarketingEmail"。 "Marketing - Email",
+  "app.screen.setup.MarketingSMS"。 "Marketing - SMS "です。
+  "app.screen.setup.OnlineBooking "です。 "Online Booking "です。
+  "app.screen.setup.PaymentTypes": "Payment Types"（支払いタイプ）。
+  "app.screen.setup.PointSale "です。 "Point of Sale "です。
+  "app.screen.setup.ReferFriend"。 "友達紹介 "をする 自分へのご褒美」。
+  "app.screen.setup.ReferralSources "を参照してください。 "Referral Sources "の略。
+  "app.screen.setup.ResourceCategories "を参照してください。 "Resource Categories"（リソースカテゴリー）。
+  "app.screen.setup.Resources "です。 "Resources "です。
+  "app.screen.setup.SalesSettings "を参照してください。 "販売設定 "について
+  "app.screen.setup.Setup "です。 "Setup "です。
+  "app.screen.setup.Share"。 "Share "です。
+  "app.screen.setup.SyncSettings "を参照してください。 "Sync Settings "を参照してください。
+  "app.screen.setup.Taxes "です。 "Taxes "です。
+  "app.screen.setup.TopUpCredits": "Top-Up Credits"。
+  "app.screen.setup.Wallet "です。 "Wallet "です。
+  "app.screen.setup.accDesc": "ビジネスネームやタイムゾーンなどの設定を管理する"
+  "app.screen.setup.billActivityDesc": "請求書や詳細な取引履歴の閲覧 "ができます。
+  "app.screen.setup.billDetailsDesc": "お支払い方法や発行される請求書に表示される内容を設定する"
+  "app.screen.setup.cancelDesc": "お客様がアポイントメントに来なかった理由を追跡"
+  "app.screen.setup.cardDesc": "クライアントカードからの資金を受け取るための銀行口座の設定 "を行います。
+  "app.screen.setup.client.CancelReasons.addCancelFee": "Add Cancellation Fee"（キャンセル料の追加）。
+  "app.screen.setup.client.CancelationReasons.cancel "です。 "Cancel "です。
+  "app.screen.setup.client.CancelationReasons.cancelFee": "Cancelation Fee",
+  "app.screen.setup.client.CancelationReasons.edit": "Edit"（編集）です。
+  "app.screen.setup.client.CancelReasons.editCancelFee": "Edit Cancellation Fee "の略。
+  "app.screen.setup.client.CancelReasons.fullCancelFee": "Full Cancellation Fee",
+  "app.screen.setup.client.CancelationReasons.hours": "Hours "です。
+  "app.screen.setup.client.CancelationReasons.name": "Name"(名前)です。
+  "app.screen.setup.client.CancelationReasons.noShow": "no show "です。
+  "app.screen.setup.client.CancelationReasons.percent": "Percent "です。
+  "app.screen.setup.client.CancelationReasons.save": "Save "です。
+  "app.screen.setup.client.CancelationReasons.type": "Type "を選択します。
+  "app.screen.setup.client.CancelationReasons.value": "Value"（価値）です。
+  "app.screen.setup.client.clientNotificationSettings.clientBuyVouchers": "Clinic Software Proを有効にすることで、クライアントにClinic Softwareのマーケットプレイスからオンラインでクーポンを購入させたり、直接予約リンクを経由させたりすることができます。"
+  "app.screen.setup.client.clientNotificationSettings.contact": "コンタクトサポート"。
+  "app.screen.setup.client.clientNotificationSettings.incraseSale": "クリニックソフトプラス "でクーポン券のネット販売で売上アップ
+  "app.screen.setup.client.clientNotificationSettings.learnMore": "Learn More "をクリックしてください。
+  "app.screen.setup.client.clientNotificationSettings.voucher": "あなたの伝票は｜",
+  "app.screen.setup.client.referralSources.active": "Active "と表示されます。
+  "app.screen.setup.client.referralSources.addMarketingSource": "Add Marketing Source "の略。
+  "app.screen.setup.client.referralSources.addReferralSucces": "Referral source added successfully "と表示されます。
+  "app.screen.setup.client.referralSources.added": "Added "となっています。
+  "app.screen.setup.client.referralSources.cancel "です。 "Cancel "です。
+  "app.screen.setup.client.referralSources.displayOrder": "表示順 "です。
+  "app.screen.setup.client.referralSources.edit"。 "Edit"（編集）です。
+  "app.screen.setup.client.referralSources.editMarketingSource": "Edit Marketing Source "の略。
+  "app.screen.setup.client.referralSources.isActive": "Is Active "のことです。
+  "app.screen.setup.client.referralSources.marketingSourceEdit": "marketing sources edit "です。
+  "app.screen.setup.client.referralSources.marketingSources"。 "Marketing Sources"
+  "app.screen.setup.client.referralSources.marketingSourcesAdd": "marketing sources add "です。
+  "app.screen.setup.client.referralSources.name": "Name"(名前)です。
+  "app.screen.setup.client.referralSources.notActive": "Not Active "と表示されます。
+  "app.screen.setup.client.referralSources.notAddReferral": "Could not add referral source "と表示されます。
+  "app.screen.setup.client.referralSources.notEditReferralSource": "Could not edit referral source "と表示されます。
+  "app.screen.setup.client.referralSources.referralSourceEditsucces": "Referral source edited successfully "と表示されます。
+  "app.screen.setup.client.referralSources.save": "Save "です。
+  "app.screen.setup.client.referralSources.support "です。 "SUPPORT "です。
+  "app.screen.setup.client.referralSources.trackingCode": "Tracking Code"(トラッキングコード)です。
+  "app.screen.setup.discountDesc": "チェックアウト時に使用する手動の割引タイプを設定する"。
+  "app.screen.setup.emailDesc ": "Boost sales and fill your calendar with intelligent marketing tools" (英語)
+  "app.screen.setup.formDesc": "見込み客や顧客のためのミーティングフォームを作成する"
+  "app.screen.setup.langDesc": "Change App Language"（アプリの言語変更）。
+  "app.screen.setup.locsDesc": "あなたのビジネスのための複数のアウトレットを管理する"
+  "app.screen.setup.messagesDesc": "クリントに送られた予約に関するメッセージを確認する"
+  "app.screen.setup.notifDesc": "お客様に送る予約に関するメッセージの管理"
+  "app.screen.setup.onlineDesc": "オンラインで表示されるビジネス情報やプロフィール画像を調整する"
+  "app.screen.setup.paymentDesc ": "チェックアウト時に使用する手動の支払いタイプを設定します。
+  "app.screen.setup.pointOfSale.adressLine1": "Address Line 1 "のことです。
+  "app.screen.setup.pointOfSale.adressLine2": "アドレスライン2 "です。
+  "app.screen.setup.pointOfSale.billTiltle "です。 "Bill Title"（ビルタイトル）です。
+  "app.screen.setup.pointOfSale.cancel "です。 "Cancel "です。
+  "app.screen.setup.pointOfSale.centerReceipt "です。 "センターレシート "のことです。
+  "app.screen.setup.pointOfSale.clientsBuyVouchersOnline"。 "Clinic Software Proを有効にすることで、クライアントにClinic Softwareのマーケットプレイスからオンラインでクーポンを購入させたり、直接予約リンクを経由させたりすることができます。"
+  "app.screen.setup.pointOfSale.contactSupport": "コンタクトサポート"。
+  "app.screen.setup.pointOfSale.editSuccesInvoice": "Invoice template edited successfully "と表示されます。
+  "app.screen.setup.pointOfSale.incraseSales "です。 "クリニックソフトプラス "でクーポン券のネット販売で売上アップ
+  "app.screen.setup.pointOfSale.invoiceTpl": "Invoice Template"（インボイステンプレート）。
+  "app.screen.setup.pointOfSale.learnMore": "Learn More "をクリックしてください。
+  "app.screen.setup.pointOfSale.locationType": "ロケーションタイプ "です。
+  "app.screen.setup.pointOfSale.notEditInvoice": "Could not edit invoice template "と表示される。
+  "app.screen.setup.pointOfSale.phoneNumber": "電話番号 "です。
+  "app.screen.setup.pointOfSale.postalCode": "Post Code"(ポストコード)です。
+  "app.screen.setup.pointOfSale.printReceipt "です。 "Print Receipts"(レシートの印刷)です。
+  "app.screen.setup.pointOfSale.receiptFooter "です。 "レシートフッター "です。
+  "app.screen.setup.pointOfSale.reciptHeader": "Receipt Header "のことです。
+  "app.screen.setup.pointOfSale.reciptWidth": "レシート幅（px）"。
+  "app.screen.setup.pointOfSale.save": "Save "です。
+  "app.screen.setup.pointOfSale.tax.AddTax "です。 "Add Tax Rate",
+  "app.screen.setup.pointOfSale.tax.BillName": "Bill Name"（ビル・ネーム）です。
+  "app.screen.setup.pointOfSale.tax.Cancel"。 "Cancel "です。
+  "app.screen.setup.pointOfSale.tax.Edit"。 "Edit"（編集）です。
+  "app.screen.setup.pointOfSale.tax.EditTax "です。 "Edit Tax Rate"（税率の編集）です。
+  "app.screen.setup.pointOfSale.tax.GeneralTax "です。 "General Tax Rates",
+  "app.screen.setup.pointOfSale.tax.Name": "Name"(名前)です。
+  "app.screen.setup.pointOfSale.tax.ProductTax "を参照してください。 "Product Tax Rates",
+  "app.screen.setup.pointOfSale.tax.Save": "Save "です。
+  "app.screen.setup.pointOfSale.tax.TaxRates "を参照してください。 "Tax Rates",
+  "app.screen.setup.pointOfSale.tax.Taxes"。 "Taxes "です。
+  "app.screen.setup.pointOfSale.tax.Value": "Value"（価値）です。
+  "app.screen.setup.pointOfSale.tax.addFail": "Could not add tax rate "と表示されます。
+  "app.screen.setup.pointOfSale.tax.addSucc": "Tax Rate added successfully "と表示されます。
+  "app.screen.setup.pointOfSale.tax.description": "あなたのビジネスの税率を追加・修正してください"
+  "app.screen.setup.pointOfSale.tax.discount": "Tax Rate for Discount Codes",
+  "app.screen.setup.pointOfSale.tax.drinks "です。 "アポイントメント・ドリンクの税率"。
+  "app.screen.setup.pointOfSale.tax.editFail": "Could not edit tax rate "と表示されます。
+  "app.screen.setup.pointOfSale.taxs.editSucc": "Tax rate edited successfully "と表示されます。
+  "app.screen.setup.pointOfSale.tax.powerPlates "です。 "パワープレートコースの税率 "について
+  "app.screen.setup.pointOfSale.tax.redLight"。 "レッドライトセラピーパッケージの税率"。
+  "app.screen.setup.pointOfSale.tax.tanning1"。 "Tanning Packages "の税率
+  "app.screen.setup.pointOfSale.tax.tanning2"。 "Tanning Products "の税率
+  "app.screen.setup.pointOfSale.tax.treatwell": "新トリートウェルサービスの税率"。
+  "app.screen.setup.pointOfSale.title": "Title"(タイトル)です。
+  "app.screen.setup.pointOfSale.yourVoucher"。 "あなたの伝票は｜",
+  "app.screen.setup.refDesc": "カスタムソースを設定して、クライアントがどのようにしてあなたのビジネスを見つけたかを追跡する "というものです。
+  "app.screen.setup.resCatDesc": "リソースカテゴリの設定"
+  "app.screen.setup.resDesc": "部屋、椅子、設備などの予約可能なリソースの設定"
+  "app.screen.setup.salesDesc": "デフォルトのバウチャーの有効期間とスタッフのコミッションを管理する "というものです。
+  "app.screen.setup.seqDesc": "請求書のカスタムプレフィックスと番号配列の設定"
+  "app.screen.setup.shareDesc": "リンクをどこでも共有 "することができます。
+  "app.screen.setup.smsDesc": "インテリジェントなマーケティングツールで売上を伸ばし、カレンダーを埋める"
+  "app.screen.setup.syncDesc": "連絡先やカレンダーなどとの同期を設定する"
+  "app.screen.setup.testsDesc": "Manage tax rates that apply to items sold at checkout"（チェックアウト時に販売されるアイテムに適用される税率を管理する）。
+  "app.screen.setup.templateDesc": "顧客に発行する請求書に表示する内容を設定する"
+  "app.screen.setup.topUpDesc": "Top-up your credit and buying SMS bundles "です。
+  "app.screen.setup.walletDesc": "各顧客の取引履歴や、現在の口座残高を確認できる"
+  "app.screen.staff.None "です。 "None"
+  "app.screen.staff.SelectAll "です。 "Select all "と表示されます。
+  "app.screen.staff.addStaff "です。 "Add staff "です。
+  "app.screen.staff.allowDel "です。 "Allow deletion of clients"（クライアントの削除を許可する）。
+  "app.screen.staff.areYouSure "です。 "Are you sure you want to delete the staff? "と言われてしまいました。
+  "app.screen.staff.barcode "です。 "Barcode "です。
+  "app.screen.staff.browsePhoto "です。 "あなたの写真をブラウズする"。
+  "app.screen.staff.cancel "です。 "Cancel "です。
+  "app.screen.staff.cartArea": "カートエリア有効化"。
+  "app.screen.staff.couldntDel "です。 "Couldn't delete staff!"と表示されました。
+  "app.screen.staff.delete "です。 "Delete "を使用しています。
+  "app.screen.staff.details "です。 "詳細 "をご覧ください。
+  "app.screen.staff.disableClientProfile": "クライアントのプロフィールページを無効にする（オンライン予約スタッフの管理者）"というものです。
+  "app.screen.staff.disableListing": "他のスタッフのタスクのリストを無効にする"。
+  "app.screen.staff.disableListingApp "です。 "他のスタッフのアポイントメントのリストを無効にする"。
+  "app.screen.staff.disableListingAppOnline "です。 "他のスタッフのアポイントメントの一覧表示を無効にする（オンライン予約スタッフの管理画面／モバイル）"
+  "app.screen.staff.disableLogin": "Disable login (CRM) "と表示されます。
+  "app.screen.staff.edit "です。 "Edit"（編集）です。
+  "app.screen.staff.editStaff "です。 "Edit staff "です。
+  "app.screen.staff.enableDaybook "です。 "DayBookのメール通知を有効にする"。
+  "app.screen.staff.enableDel": "請求書/領収書の削除を有効にする"
+  "app.screen.staff.enableEditing": "Enable editing of client account balance"（クライアントのアカウント残高の編集を可能にする）。
+  "app.screen.staff.enableListingStaff "です。 "他のスタッフが割り当てたタスクのリストを有効にする"。
+  "app.screen.staff.enableListingTasks": "全部門からのタスクのリストアップを可能にする"。
+  "app.screen.staff.enableVoid "です。 "請求書/領収書の無効化を有効にする"
+  "app.screen.staff.fullName": "フルネーム "です。
+  "app.screen.staff.hideClientPhoneEmailCRM "です。 "Hide client phone and email (CRM) "です。
+  "app.screen.staff.hideClientPhoneEmailOnline": "Hide client phone and e-mail (online booking staff admin) "と記載されています。
+  "app.screen.staff.ignoreClockin "です。 "Ignore clock-in check (operate transactions and day book) "という言葉があります。
+  "app.screen.staff.invalidOffset": "Invalid offset!"
+  "app.screen.staff.location "です。 "Location "という言葉があります。
+  "app.screen.staff.nickname "です。 "ニックネーム "について
+  "app.screen.staff.phone "です。 "Phone No. "と表示されます。
+  "app.screen.staff.remove "です。 "Remove "です。
+  "app.screen.staff.restrictAccess": "他の場所へのアクセスを制限する"。
+  "app.screen.staff.save "です。 "Save "です。
+  "app.screen.staff.searchBy": "電話、メール、名前で検索"。
+  "app.screen.staff.services "です。 "サービス "です。
+  "app.screen.staff.setup.screen.app.language.screenTitle": "Change Language "です。
+  "app.screen.staff.setup.screen.app.refer.email"。 "Eメール "です。
+  "app.screen.staff.setup.screens.app.refer.email.agreeTerms": "Please agree to terms and conditions to proceed "と表示されます。
+  "app.screen.staff.setup.screen.app.refer.email.cancel"。 "Cancel "です。
+  "app.screen.staff.setup.screen.app.refer.email.emailMessaInitial": "Clinic Software®.com "は、以下のようなツールで企業を支援するために作成された賞によると、最も革新的なSoftware as a Serviceとして認められました。 \Grow Sales\* Save Time\* Get Organized\* I think it could be help you too, check out",
+  "app.screen.staff.setup.screen.app.refer.email.emailSucces"。 "Email sent successfully "と表示されます。
+  "app.screen.staff.setup.screen.app.refer.email.enterEmailAdress": "Please enter an email address "と表示されます。
+  "app.screen.staff.setup.screens.app.refer.email.inviteFriend": "お友達をClinicSoftware.comに招待して、その方がプランにサインアップすると、100ポンドのギフトカードか、お好きな場所で翌月のサブスクリプションのクレジットがもらえます。"
+  "app.screen.staff.setup.screen.app.refer.email.mess"。 "メッセージ "です。
+  "app.screen.staff.setup.screen.app.refer.email.receivedEmail": "Recipient Email Address"（受信者メールアドレス）です。
+  "app.screen.staff.setup.screen.app.refer.email.send"。 "Send "です。
+  "app.screen.staff.setup.screens.app.refer.email.share "です。 "Share "です。
+  "app.screen.staff.setup.screens.app.refer.email.shareLink"。 "Share the link: "と表示されます。
+  "app.screen.staff.setup.screens.app.refer.email.terms "を参照してください。 "Agree with Terms and Conditions "と表示されます。
+  "app.screen.staff.setup.screen.app.refer.email.writeMess"。 "メッセージをここに書く"。
+  "app.screen.staff.setup.screens.app.refer.refFriend "です。 "友達紹介 "をする
+  "app.screen.staff.setup.screens.app.refer.sms "です。 "SMS "を使用しています。
+  "app.screen.staff.setup.screens.app.refer.sms.agreeTerms": "Agree with Terms and Conditions "と表示されます。
+  "app.screen.staff.setup.screens.app.refer.sms.cancel "です。 "Cancel "です。
+  "app.screen.staff.setup.screen.app.refer.sms.initialValue": "Clinic Software®.com "は、賞を受賞した最も革新的なソフトウェアで、売上拡大、時間短縮、整理整頓のためのツールで企業を支援するために作られました。 \あなたにも役立つと思うから、チェックしてみてね」と言われました。
+  "app.screen.staff.setup.screens.app.refer.sms.inviteFriend "です。 "友人をClinicSoftware.comに招待すると、その友人がプランにサインアップした際に、100ポンドのギフトカードまたは次の月のサブスクリプションのためのクレジットを選択してもらうことができます。
+  "app.screen.staff.setup.screens.app.refer.sms.mess "です。 "メッセージ "です。
+  "app.screen.staff.setup.screen.app.refer.sms.reciptSMS": "Recipient SMS Number"（受信者のSMS番号）です。
+  "app.screen.staff.setup.screen.app.refer.sms.send"。 "Send "です。
+  "app.screen.staff.setup.screens.app.refer.sms.share "です。 "Share "です。
+  "app.screen.staff.setup.screens.app.refer.sms.shareLink"。 "Share the link: "と表示されます。
+  "app.screen.staff.setup.screens.app.refer.sms.smsSucces "です。 "SMS Message sent successfully "と表示されます。
+  "app.screen.staff.setup.screens.app.refer.sms.terms "を参照してください。 "Please agree to terms and conditions to proceed "と表示されます。
+  "app.screen.staff.setup.screen.app.refer.sms.validPhone": "Please enter a valid phone number "と表示されます。
+  "app.screen.staff.setup.screen.app.refer.sms.writeMess"。 "メッセージをここに書く"。
+  "app.screen.staff.setup.screens.app.sync.calendar "です。 "Calendar sync "です。
+  "app.screen.staff.setup.screens.app.sync.calendarSync.calendar "です。 "Calendar sync "です。
+  "app.screen.staff.setup.screens.app.sync.calendarSync.selectNever": "You selected ━━ never ask again━━"。 システム設定から許可を有効にしてください！」と表示されました。
+  "app.screen.staff.setup.screens.app.sync.calendarSync.syncSett": "Calendar Sync "です。
+  "app.screen.staff.setup.screens.app.sync.caller "です。 "Caller id "です。
+  "app.screen.staff.setup.screens.app.sync.callerID.caller "です。 "Caller ID "のことです。
+  "app.screen.staff.setup.screens.app.sync.callerID.selectNever": "You selected ━━ never ask again━━"。 システム設定から許可を有効にしてください！」と表示されました。
+  "app.screen.staff.setup.screens.app.sync.callerID.syncSett": "Caller ID "のことです。
+  "app.screen.staff.setup.screens.app.sync.contact "です。 "Contacts sync"（連絡先の同期）です。
+  "app.screen.staff.setup.screens.app.sync.contactsSync.contact "です。 "Contacts sync"（連絡先の同期）です。
+  "app.screen.staff.setup.screens.app.sync.contactsSync.selectNever": "You selected ━━ never ask again━━"。 システム設定から許可を有効にしてください！」と表示されました。
+  "app.screen.staff.setup.screens.app.sync.contactsSync.syncSett": "Contacts Sync"。
+  "app.screen.staff.setup.screens.app.sync.selectNever": "You selected ━━ never ask again━━"。 システム設定から許可を有効にしてください！」と表示されました。
+  "app.screen.staff.setup.screens.app.sync.syncSett": "Sync Settings "を参照してください。
+  "app.screen.staff.showInDaybook "です。 "Show in DayBook "を使用しています。
+  "app.screen.staff.showInHistory": "Show in history "です。
+  "app.screen.staff.showInOnline "です。 "オンライン予約での表示（「DayBookでの表示」も必須）"となっています。
+  "app.screen.staff.showInReports "です。 "Show in reports"（レポートに表示する）。
+  "app.screen.staff.staff "です。 "スタッフ "です。
+  "app.screen.staff.staffAdded": "Staff added successfully"。
+  "app.screen.staff.staffDel "です。 "Staff deleted successfully "と表示されます。
+  "app.screen.staff.staffDetails "です。 "スタッフの詳細 "をご覧ください。
+  "app.screen.staff.staffUpd "です。 "Staff updated successfully "とあります。
+  "app.screen.staff.type "です。 "Type "を選択します。
+  "app.screen.staff.useCamera "です。 "カメラを使う"。
+  "app.screen.tasks.addTask "です。 "Add task"(タスクの追加)です。
+  "app.screen.tasks.apply": "Apply "をクリックしてください。
+  "app.screen.tasks.areYouSure "です。 "Are you sure you want to delete the task? "と表示されます。
+  "app.screen.tasks.assignTo": "Assign to "の部分です。
+  "app.screen.tasks.associateWith": "Associate with "ですね。
+  "app.screen.tasks.atTask "です。 "At task due time "です。
+  "app.screen.tasks.cancel "です。 "Cancel "です。
+  "app.screen.tasks.categories "です。 "Categories"（カテゴリー）です。
+  "app.screen.tasks.completed": "Completed"
+  "app.screen.tasks.couldntDel "です。 "Couldn't delete task!"と表示されました。
+  "app.screen.tasks.custom": "カスタム "です。
+  "app.screen.tasks.days"。 "days "です。
+  "app.screen.tasks.delete "です。 "Delete "を使用しています。
+  "app.screen.tasks.deleted": "Deleted"（削除）です。
+  "app.screen.tasks.dueDate": "Due date"（期限）です。
+  "app.screen.tasks.dueThisWeek": "Due this week"
+  "app.screen.tasks.dueTime": "Due time "のことです。
+  "app.screen.tasks.dueToday": "Due today"
+  "app.screen.tasks.edTask "です。 "Edit task"(タスクの編集)です。
+  "app.screen.tasks.edit "です。 "Edit"（編集）です。
+  "app.screen.tasks.emailReminder "です。 "Email Reminder "のことです。
+  "app.screen.tasks.filters"。 "Filters "です。
+  "app.screen.tasks.invalidOffset": "Invalid offset!"
+  "app.screen.tasks.labels "です。 "ラベル "のことです。
+  "app.screen.tasks.lowCaseLabels": "labels "です。
+  "app.screen.tasks.month "です。 "month "です。
+  "app.screen.tasks.months "です。 "months "となっています。
+  "app.screen.tasks.newTask": "New Task "のことです。
+  "app.screen.tasks.noTasks": "No Tasks "と表示されます。
+  "app.screen.tasks.none": "None"
+  "app.screen.tasks.notes "です。 "Notes "です。
+  "app.screen.tasks.oneDay"。 "1日前 "のことです。
+  "app.screen.tasks.oneHour": "1時間前"
+  "app.screen.tasks.oneWeek": "1週間前"。
+  "app.screen.tasks.open "です。 "オープン "です。
+  "app.screen.tasks.overdue": "Overdue"(期限切れ)です。
+  "app.screen.tasks.reminder "です。 "Reminder "です。
+  "app.screen.tasks.save "です。 "Save "です。
+  "app.screen.tasks.searchBy": "電話、メール、名前で検索"。
+  "app.screen.tasks.selectADate": "Select a date "と表示されます。
+  "app.screen.tasks.smsReminder "です。 "SMS Reminder "です。
+  "app.screen.tasks.submit"。 "Submit"（提出）です。
+  "app.screen.tasks.swipeTo": "Swipe to UNDO"。
+  "app.screen.tasks.taskCompleted": "Task completed!"
+  "app.screen.tasks.taskSuccEdit": "Task successfully edited!"と表示されます。
+  "app.screen.tasks.tasks "です。 "Tasks"（タスク）。
+  "app.screen.tasks.tasksDel": "Task deleted successfully "と表示されます。
+  "app.screen.tasks.tasksSucc": "Task successfully added!"と表示されます。
+  "app.screen.tasks.thirtyMin "です。 "30分前 "となっています。
+  "app.screen.tasks.title": "Title"(タイトル)です。
+  "app.screen.tasks.today "です。 "Today "です。
+  "app.screen.tasks.tomorrow "です。 "Tomorrow "です。
+  "app.screen.tasks.weeks": "weeks "です。
+  "app.screen.tasks.youHaveNo "です。 "You have no tasks in "という言葉があります。
+  "app.screen.today.ago"。 "ago "です。
+  "app.screen.today.dueToday "です。 "due today "である。
+  "app.screen.today.in"。 "in "となっています。
+  "app.screen.today.meetingsSched": "Meetings scheduled today "という言葉があります。
+  "app.screen.today.progress "です。 "Ongoing "のことです。
+  "app.screen.today.overdue": "overdue "です。
+  "app.screen.today.swipeTo": "Swipe to UNDO"。
+  "app.screen.today.taskCompleted": "Task completed!"
+  "app.screen.today.today "です。 "Today "です。
+  "app.screen.today.nextBook"。 "Upcoming Bookings "をご覧ください。
+  "app.screen.today.upcomingTasks": "Upcoming Tasks"
+  "app.screen.today.viewAllBook "です。 "View all bookings" (すべての予約を見る)
+  "app.screen.today.viewAllTasks": "すべてのタスクを表示 "します。
+  "app.screen.upgradeAccount.Activity": "Activity "です。
+  "app.screen.upgradeAccount.Analytics "を参照してください。 "Analytics "です。
+  "app.screen.upgradeAccount.Basic": "Basic "です。
+  "app.screen.upgradeAccount.Bookings "を参照してください。 "Booking",
+  "app.screen.upgradeAccount.Contacts": "Contacts"(コンタクト)です。
+  "app.screen.upgradeAccount.Deals "を参照してください。 "Deals "です。
+  "app.screen.upgradeAccount.Enterprise": "Enterprise "です。
+  "app.screen.upgradeAccount.Inventory": "Inventory "です。
+  "app.screen.upgradeAccount.Leads "です。 "Leads "です。
+  "app.screen.upgradeAccount.Marketing": "Marketing "です。
+  "app.screen.upgradeAccount.None": "None"
+  "app.screen.upgradeAccount.Premium": "Premium "です。
+  "app.screen.upgradeAccount.Professional": "プロフェッショナル "です。
+  "app.screen.upgradeAccount.Reports "を参照してください。 "Reports "を参照してください。
+  "app.screen.upgradeAccount.Services "を参照してください。 "サービス "です。
+  "app.screen.upgradeAccount.Staff": "スタッフ "です。
+  "app.screen.upgradeAccount.addService": "サービスカテゴリーの追加"
+  "app.screen.upgradeAccount.allowService": "サービスをオンラインで予約できるようにする"。
+  "app.screen.upgradeAccount.appSchedule": "アポイントメントスケジューリング"。
+  "app.screen.upgradeAccount.askPrice": "Ask price when set price is 0 ",
+  "app.screen.upgradeAccount.availableOn": "Available on "となっています。
+  "app.screen.upgradeAccount.category "を参照してください。 "Category "を参照してください。
+  "app.screen.upgradeAccount.categoryTitle": "Category title "を参照してください。
+  "app.screen.upgradeAccount.consultationForms "を参照してください。 "相談フォーム"
+  "app.screen.upgradeAccount.contactSupport": "コンタクトサポート"。
+  "app.screen.upgradeAccount.couponCodes": "Coupon codes"（クーポンコード）です。
+  "app.screen.upgradeAccount.device": "device "です。
+  "app.screen.upgradeAccount.devices": "devices"（デバイス）です。
+  "app.screen.upgradeAccount.displayOn": "オンライン予約での表示"
+  "app.screen.upgradeAccount.dureToRest": "アンドロイドOSの制限により、メッセージの送信にはタップが必要となります..."
+  "app.screen.upgradeAccount.duration": "Duration"（期間）です。
+  "app.screen.upgradeAccount.free "になります。 "FREE "です。
+  "app.screen.upgradeAccount.iconUrl": "Icon URL "です。
+  "app.screen.upgradeAccount.imageUrl": "Image URL "のことです。
+  "app.screen.upgradeAccount.instantBooking": "インスタント予約通知、リマインダー、フォローアップ"。
+  "app.screen.upgradeAccount.loading": "Loading... "という言葉があります。
+  "app.screen.upgradeAccount.location": "Location "という言葉があります。
+  "app.screen.upgradeAccount.newCat": "New Category "のことです。
+  "app.screen.upgradeAccount.newService": "新サービス"
+  "app.screen.upgradeAccount.onlineBook "です。 "Online Booking "です。
+  "app.screen.upgradeAccount.onlineBookDesc": "Online booking description "を参照してください。
+  "app.screen.upgradeAccount.onlineBookResCat": "Online booking resource category" (オンライン予約リソースカテゴリー)
+  "app.screen.upgradeAccount.priceExcl": "Price (Excl.Tax) "と表示されます。
+  "app.screen.upgradeAccount.priceIncl": "Price (Inc.Tax)",
+  "app.screen.upgradeAccount.resourceCat": "Resource category "の略。
+  "app.screen.upgradeAccount.save": "Save "です。
+  "app.screen.upgradeAccount.searchService": "サービスを名前で検索"。
+  "app.screen.upgradeAccount.section": "Section"（セクション）です。
+  "app.screen.upgradeAccount.semiAuto "です。 "お客様の端末とキャリアを介して送信される半自動イベント"
+  "app.screen.upgradeAccount.serviceAdd": "Service add "です。
+  "app.screen.upgradeAccount.serviceDetails": "サービスの詳細"
+  "app.screen.upgradeAccount.serviceEdit": "サービスエディット"。
+  "app.screen.upgradeAccount.serviceSucc": "Service Successfully Added "と表示されます。
+  "app.screen.upgradeAccount.serviceTitle": "サービスタイトル "です。
+  "app.screen.upgradeAccount.services "です。 "サービス "です。
+  "app.screen.upgradeAccount.taxRate": "Tax Rate",
+  "app.screen.upgradeAccount.thisService": "このサービスはすでに存在する。 新しいサービスを入力してください」と表示されます。
+  "app.screen.upgradeAccount.unlimMsg": "Unlimited appointments "のことです。
+  "app.screen.upgradeAccount.upgradeAccount "です。 "アップグレードアカウント"
+  "app.screen.upgradeAccount.yourCurr": "Your current plan"
+}

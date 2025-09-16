@@ -1,0 +1,21 @@
+/**
+ * AddCategory constants
+ *
+ */
+
+const SCOPE = 'app/AddCategory';
+
+export const ACTIONS = {
+  WS_ADD_SERVICE_CATEGORY: 'add_service_category',
+  WS_GET_SERVICE_SECTIONS: 'get_services_sections_list',
+};
+
+//
+export const ADD_SERVICE_CATEGORY = `${SCOPE}/ADD_SERVICE_CATEGORY`;
+export const ADD_SERVICE_CATEGORY_SUCCESS = `${SCOPE}/ADD_SERVICE_CATEGORY_SUCCESS`;
+export const ADD_SERVICE_CATEGORY_ERROR = `${SCOPE}/ADD_SERVICE_CATEGORY_ERROR`;
+
+//
+export const GET_SERVICE_SECTIONS = `${SCOPE}/GET_SERVICE_SECTIONS`;
+export const GET_SERVICE_SECTIONS_SUCCESS = `${SCOPE}/GET_SERVICE_SECTIONS_SUCCESS`;
+export const GET_SERVICE_SECTIONS_ERROR = `${SCOPE}/GET_SERVICE_SECTIONS_ERROR`;
